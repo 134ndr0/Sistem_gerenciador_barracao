@@ -1,0 +1,44 @@
+CREATE TABLE item_ped_compra (
+    itempedcomp_id NUMBER(10) NOT NULL,
+    qtde           NUMBER(10) NOT NULL,
+    vlr_unit       NUMBER(5, 2) NOT NULL,
+    embala_id      NUMBER NOT NULL,
+    pedcompra_id   NUMBER(10) NOT NULL,
+    obs            VARCHAR2(100),
+    produto_id     NUMBER(10) NOT NULL
+);
+
+CREATE INDEX itempedcomp_embala_fk_i ON
+    item_ped_compra (
+        embala_id
+    ASC );
+
+CREATE INDEX itempedcom_pedcompra_fk_i ON
+    item_ped_compra (
+        pedcompra_id
+    ASC );
+
+ALTER TABLE item_ped_compra ADD CONSTRAINT ped_compra_pk PRIMARY KEY ( itempedcomp_id );
+
+ALTER TABLE item_ped_compra
+    ADD CONSTRAINT itempedcom_pedcompra_fk FOREIGN KEY ( pedcompra_id )
+        REFERENCES ped_compra ( pedcompra_id );
+
+ALTER TABLE item_ped_compra
+    ADD CONSTRAINT itempedcomp_embala_fk FOREIGN KEY ( embala_id )
+        REFERENCES embala ( embala_id );
+
+ALTER TABLE item_ped_compra
+    ADD CONSTRAINT itempedcomp_produto_fk FOREIGN KEY ( produto_id )
+        REFERENCES produto ( produto_id );
+
+CREATE SEQUENCE itempedcomp_seq START WITH 1 NOCACHE ORDER;
+
+CREATE OR REPLACE TRIGGER trg_itempedcomp BEFORE
+    INSERT ON item_ped_compra
+    FOR EACH ROW
+    WHEN ( new.itempedcomp_id IS NULL )
+BEGIN
+    :new.itempedcomp_id := itempedcomp_seq.nextval;
+END;
+/

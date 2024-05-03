@@ -1,0 +1,118 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="681D4C4D-BEC6-82F3-888C-5C2609C8C2C6" name="meiocomunica">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-03 13:22:26 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<ordsAlias>table_10</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="meiocomuni_id" id="FB52CEB5-70AB-1A09-65C6-43377E1670A0">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-03 13:23:15 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<autoIncrementSequenceName>meiocomuni_seq</autoIncrementSequenceName>
+<autoIncrementTriggerName>trg_meiocomuni</autoIncrementTriggerName>
+</Column>
+<Column name="pessoa_id" id="82801490-7C1F-5A96-575A-CB670D684F79">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-03 13:29:56 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>15</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="8756AA4A-1918-D362-18FE-EA12E9B61E67" referredColumn="F09B9E0E-C933-A0F4-BF70-A9621223FD60"/>
+</associations>
+</Column>
+<Column name="descr" id="574B7C9A-F6CE-2D5A-6F89-BB1B592FDA20">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-03 14:50:40 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100</dataTypeSize>
+<ownDataTypeParameters>100,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="tpmeiocom_id" id="A61DFAF1-B0F7-3404-281D-C1CFB2E510A2">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-03 17:17:08 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="6F8C8587-F9D5-C1D6-FBBD-5353FFFA5DD7" referredColumn="18ACAFDA-75B6-9E1B-D39D-EBA63D21D0F6"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="8185A6A2-37DD-7922-4544-5E44C87309CD" name="meiocomuni_pk">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-03 13:23:15 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="FB52CEB5-70AB-1A09-65C6-43377E1670A0"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="2D666515-ACAA-F0A0-07DC-4351414F99A8" name="meiocomuni_pessoa_fk_i">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-03 13:37:53 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="82801490-7C1F-5A96-575A-CB670D684F79"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="68DB3D35-5CCF-1FD0-ABC9-CDFBAD98187E" name="meiocomuni_tpmeiocom_fk_i">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-03 17:19:48 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="A61DFAF1-B0F7-3404-281D-C1CFB2E510A2"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="79608CDA-3939-612D-A35E-04239163B220" name="meiocomuni_pessoa_fk">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-03 13:29:56 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="82801490-7C1F-5A96-575A-CB670D684F79"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="70743F15-980C-2D0E-62A1-742C5D9F1E38" name="meiocomuni_tpmeiocom_fk">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-03 17:17:08 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="A61DFAF1-B0F7-3404-281D-C1CFB2E510A2"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

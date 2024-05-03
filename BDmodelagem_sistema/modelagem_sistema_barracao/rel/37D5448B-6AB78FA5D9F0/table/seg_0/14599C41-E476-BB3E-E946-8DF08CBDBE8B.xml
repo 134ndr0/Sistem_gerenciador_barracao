@@ -1,0 +1,62 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="14599C41-E476-BB3E-E946-8DF08CBDBE8B" name="pessoa">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-03 12:44:25 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<ordsAlias>table_1</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="pessoa_id" id="F09B9E0E-C933-A0F4-BF70-A9621223FD60">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-03 12:45:31 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>15</dataTypePrecision>
+<ownDataTypeParameters>,15,</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<autoIncrementSequenceName>pessoa_seq</autoIncrementSequenceName>
+<autoIncrementTriggerName>trg_pessoa</autoIncrementTriggerName>
+</Column>
+<Column name="nome" id="B548AB08-5692-C294-97F2-1D6FFB63C06F">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-03 12:45:56 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>60</dataTypeSize>
+<ownDataTypeParameters>60,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nome_fant" id="8C38FA42-C173-FE67-4044-BA651175EE67">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-03 14:23:17 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30</dataTypeSize>
+<ownDataTypeParameters>30,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="5BFBD12D-18F4-8277-12F5-9E776AEBFB70" name="pessoa_pk">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-03 12:45:56 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="F09B9E0E-C933-A0F4-BF70-A9621223FD60"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

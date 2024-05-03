@@ -1,0 +1,16 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="C5EA3E2E-AD33-3A2D-5B27-0DA88E9F12B2" containerWithKeyObject="6F0F0B17-B128-D3E8-E06B-4EFB7505B09D" localFKIndex="25E2B576-582F-3A47-21B2-592E597C9A5F" name="estentr_embala_fk">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-11-17 14:33:55 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<referredTableLongName>embala</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>CC51748A-32B0-1C80-A59A-6FC592132CAE</referredTableID>
+<keyObject>D61A1882-DED4-26EE-866F-DD06C8484EB4</keyObject>
+<referredKeyID>D61A1882-DED4-26EE-866F-DD06C8484EB4</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>embala_id</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

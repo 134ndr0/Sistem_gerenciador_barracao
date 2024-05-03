@@ -1,0 +1,49 @@
+CREATE TABLE item_venda (
+    itemvenda_id NUMBER(10) NOT NULL,
+    qtde         NUMBER(10) NOT NULL,
+    vlr          NUMBER(5, 2),
+    embala_id    NUMBER NOT NULL,
+    venda_id     NUMBER(10) NOT NULL,
+    obs          VARCHAR2(100),
+    produto_id   NUMBER(10) NOT NULL
+);
+
+CREATE INDEX itemvenda_embala_fk_i ON
+    item_venda (
+        embala_id
+    ASC );
+
+CREATE INDEX itemvenda_venda_fk_i ON
+    item_venda (
+        venda_id
+    ASC );
+
+CREATE INDEX itemvenda_produto_fk_i ON
+    item_venda (
+        produto_id
+    ASC );
+
+ALTER TABLE item_venda ADD CONSTRAINT itemvenda_pk PRIMARY KEY ( itemvenda_id );
+
+ALTER TABLE item_venda
+    ADD CONSTRAINT itemvenda_embala_fk FOREIGN KEY ( embala_id )
+        REFERENCES embala ( embala_id );
+
+ALTER TABLE item_venda
+    ADD CONSTRAINT itemvenda_produto_fk FOREIGN KEY ( produto_id )
+        REFERENCES produto ( produto_id );
+
+ALTER TABLE item_venda
+    ADD CONSTRAINT itemvenda_venda_fk FOREIGN KEY ( venda_id )
+        REFERENCES venda ( venda_id );
+
+CREATE SEQUENCE itemvenda_seq START WITH 1 NOCACHE ORDER;
+
+CREATE OR REPLACE TRIGGER trg_itemvenda BEFORE
+    INSERT ON item_venda
+    FOR EACH ROW
+    WHEN ( new.itemvenda_id IS NULL )
+BEGIN
+    :new.itemvenda_id := itemvenda_seq.nextval;
+END;
+/

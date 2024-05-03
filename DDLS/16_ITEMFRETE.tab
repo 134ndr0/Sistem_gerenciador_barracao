@@ -1,0 +1,48 @@
+CREATE TABLE item_frete (
+    itemfrete_id NUMBER(10) NOT NULL,
+    qtde         NUMBER(10) NOT NULL,
+    vlr          NUMBER(10, 2) NOT NULL,
+    embala_id    NUMBER NOT NULL,
+    fretes_id    NUMBER(10) NOT NULL,
+    prod_id      NUMBER(10) NOT NULL
+);
+
+CREATE INDEX itemfrete_embala_fk_i ON
+    item_frete (
+        embala_id
+    ASC );
+
+CREATE INDEX itemfrete_produtorrural_fk_i ON
+    item_frete (
+        prod_id
+    ASC );
+
+CREATE INDEX itemfrete_fretes_fk_i ON
+    item_frete (
+        fretes_id
+    ASC );
+
+ALTER TABLE item_frete ADD CONSTRAINT itemfrete_pk PRIMARY KEY ( itemfrete_id );
+
+ALTER TABLE item_frete
+    ADD CONSTRAINT itemfrete_embala_fk FOREIGN KEY ( embala_id )
+        REFERENCES embala ( embala_id );
+
+ALTER TABLE item_frete
+    ADD CONSTRAINT itemfrete_fretes_fk FOREIGN KEY ( fretes_id )
+        REFERENCES fretes ( fretes_id );
+
+ALTER TABLE item_frete
+    ADD CONSTRAINT itemfrete_produtorrural_fk FOREIGN KEY ( prod_id )
+        REFERENCES produtor_rural ( prod_id );
+
+CREATE SEQUENCE itemfrete_seq START WITH 1 NOCACHE ORDER;
+
+CREATE OR REPLACE TRIGGER trg_itemfrete BEFORE
+    INSERT ON item_frete
+    FOR EACH ROW
+    WHEN ( new.itemfrete_id IS NULL )
+BEGIN
+    :new.itemfrete_id := itemfrete_seq.nextval;
+END;
+/

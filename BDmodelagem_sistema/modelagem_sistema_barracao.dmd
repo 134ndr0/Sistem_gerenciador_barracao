@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="modelagem_sistema_barracao" id="FFE1C905-A3F1-D0A4-5A98-1ED2B96A240E" version="3.5">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-03 12:44:09 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>FFE1C905-A3F1-D0A4-5A98-1ED2B96A240E</designId>
+</OSDM_Design>

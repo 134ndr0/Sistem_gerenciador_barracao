@@ -1,0 +1,26 @@
+CREATE TABLE parc_tit_pag (
+    parctitpag_id NUMBER(10) NOT NULL,
+    titpag_id     NUMBER(10) NOT NULL,
+    dt_venc       DATE NOT NULL,
+    dt_cad        DATE NOT NULL,
+    vlr           NUMBER(10, 2),
+    vlr_pag       NUMBER(10, 2),
+    dt_pag        DATE
+);
+
+ALTER TABLE parc_tit_pag ADD CONSTRAINT parctitapagar_pk PRIMARY KEY ( parctitpag_id );
+
+ALTER TABLE parc_tit_pag
+    ADD CONSTRAINT parctitpag_titpag_fk FOREIGN KEY ( titpag_id )
+        REFERENCES tit_pag ( titpag_id );
+
+CREATE SEQUENCE parctitapagar_seq START WITH 1 NOCACHE ORDER;
+
+CREATE OR REPLACE TRIGGER trg_parctitapagar BEFORE
+    INSERT ON parc_tit_pag
+    FOR EACH ROW
+    WHEN ( new.parctitpag_id IS NULL )
+BEGIN
+    :new.parctitpag_id := parctitapagar_seq.nextval;
+END;
+/

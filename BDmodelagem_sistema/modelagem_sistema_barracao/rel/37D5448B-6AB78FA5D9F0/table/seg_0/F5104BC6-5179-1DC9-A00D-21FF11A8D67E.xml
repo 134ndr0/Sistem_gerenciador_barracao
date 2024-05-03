@@ -1,0 +1,174 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="F5104BC6-5179-1DC9-A00D-21FF11A8D67E" name="ped_compra">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-11 17:11:45 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<ordsAlias>table_18</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="pedcompra_id" id="51A50610-8941-DBF8-607F-FDD056280C02">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-11 17:12:28 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<autoIncrementSequenceName>pedcompra_seq</autoIncrementSequenceName>
+<autoIncrementTriggerName>trg_pedcompra</autoIncrementTriggerName>
+</Column>
+<Column name="dt_compra" id="E2DF5234-0C2D-387A-6617-C58889897730">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-11 21:55:52 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="dt_entrega" id="91C44C57-2F2C-7D55-A547-C6A1334EEB03">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-11 21:56:06 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="numero_ped" id="C23E6D99-F2B3-246E-C08C-87C08E6A09F5">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-12 12:33:06 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="obs" id="91AD7912-685B-142C-48B5-35F9EBC7F943">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-11 21:56:28 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>500</dataTypeSize>
+<ownDataTypeParameters>500,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="prod_id" id="A1383C42-9B4C-AC81-C8C8-DC5AFC053E9A">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-12 14:24:14 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="5C58EAB0-565D-3EBD-0B07-6D462CD0B8FA" referredColumn="E485B4F1-2C02-BA52-2DBA-EBE1B437B478"/>
+</associations>
+</Column>
+<Column name="sit" id="79DBE090-6FDA-F4FC-6492-6AA5BA919FCD">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-09-13 14:12:41 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>3</dataTypePrecision>
+<ownDataTypeParameters>,3,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="tp_pag" id="11AB5592-16ED-9280-5110-63F87593EC11">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-09-13 14:54:05 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>2</dataTypePrecision>
+<ownDataTypeParameters>,2,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="pri_parc" id="A562C88B-94B2-0C56-50DF-D49758CAF307">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-09-22 15:20:19 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="qtde_parc" id="B346E083-C3C0-A4C0-116A-36BF646E1E36">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-09-22 15:20:38 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="period_parc" id="0A9CA334-F800-16F2-B660-98C2875485BD">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-09-22 15:21:09 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>4</dataTypePrecision>
+<ownDataTypeParameters>,4,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="0DA5DDFA-49A5-14E7-A293-5F088A12EA09" name="pedcompra_pk">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-11 17:12:28 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="51A50610-8941-DBF8-607F-FDD056280C02"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="B85C50DE-14F7-BF53-38F4-83A97E0CD6DC" name="pedcompra_produtorr_fk_i">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-26 13:15:25 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="A1383C42-9B4C-AC81-C8C8-DC5AFC053E9A"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="01798ED4-DF04-0D20-EADD-14B7506AC10B" name="pedcompra_produtorr_fk">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-12 14:24:14 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="A1383C42-9B4C-AC81-C8C8-DC5AFC053E9A"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

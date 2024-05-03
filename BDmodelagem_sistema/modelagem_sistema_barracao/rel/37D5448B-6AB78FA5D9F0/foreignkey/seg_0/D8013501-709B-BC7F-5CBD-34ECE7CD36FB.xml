@@ -1,0 +1,16 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="D8013501-709B-BC7F-5CBD-34ECE7CD36FB" containerWithKeyObject="C76C1B7D-B96D-1D8C-5133-27BD1BEE1B66" localFKIndex="E35C5F38-4862-E1DC-CD08-70462C0B4748" name="clie_pessoa_fk">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-03 12:53:30 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<referredTableLongName>pessoa</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>14599C41-E476-BB3E-E946-8DF08CBDBE8B</referredTableID>
+<keyObject>5BFBD12D-18F4-8277-12F5-9E776AEBFB70</keyObject>
+<referredKeyID>5BFBD12D-18F4-8277-12F5-9E776AEBFB70</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>pessoa_id</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

@@ -1,0 +1,16 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="CF09D12E-2E94-FAF0-F0A2-4708418CB9E8" containerWithKeyObject="31AA054D-2900-3A56-6CF3-B059552E75EF" localFKIndex="2227C776-628D-CD69-DF2F-46922C4CBFC8" name="titrec_fretes_fk">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2024-01-07 22:43:52 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<referredTableLongName>fretes</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>5F6AE836-AEF7-77CC-F33D-7600B231BE38</referredTableID>
+<keyObject>D52A8080-8978-65B6-F9E2-81A4A00A2A46</keyObject>
+<referredKeyID>D52A8080-8978-65B6-F9E2-81A4A00A2A46</referredKeyID>
+<mandatory>false</mandatory>
+<refColNames>fretes_id</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

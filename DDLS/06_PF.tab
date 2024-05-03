@@ -1,0 +1,29 @@
+CREATE TABLE pf (
+    pf_id     NUMBER(10) NOT NULL,
+    cpf       NUMBER(11) NOT NULL,
+    pessoa_id NUMBER(15) NOT NULL
+);
+
+CREATE INDEX pf_pessoa_fk_i ON
+    pf (
+        pessoa_id
+    ASC );
+
+ALTER TABLE pf ADD CONSTRAINT pf_pk PRIMARY KEY ( pf_id );
+
+ALTER TABLE pf ADD CONSTRAINT pf2_uk UNIQUE ( cpf );
+
+ALTER TABLE pf
+    ADD CONSTRAINT pf_pessoa_fk FOREIGN KEY ( pessoa_id )
+        REFERENCES pessoa ( pessoa_id );
+
+CREATE SEQUENCE pf_seq START WITH 1 NOCACHE ORDER;
+
+CREATE OR REPLACE TRIGGER trg_pf BEFORE
+    INSERT ON pf
+    FOR EACH ROW
+    WHEN ( new.pf_id IS NULL )
+BEGIN
+    :new.pf_id := pf_seq.nextval;
+END;
+/

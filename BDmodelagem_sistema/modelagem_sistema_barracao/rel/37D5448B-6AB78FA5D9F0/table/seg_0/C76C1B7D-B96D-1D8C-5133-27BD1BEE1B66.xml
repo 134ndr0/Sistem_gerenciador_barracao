@@ -1,0 +1,117 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="C76C1B7D-B96D-1D8C-5133-27BD1BEE1B66" name="clie">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-03 12:49:30 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<ordsAlias>table_3</ordsAlias>
+<endOfScript><![CDATA[insert into dominio values( dominio_seq.nextval
+                          , 'CLIE.SIT'
+                          , 'INATIVO'
+                          , 0
+                          )
+/
+insert into dominio values( dominio_seq.nextval
+                          , 'CLIE.SIT'
+                          , 'ATIVO'
+                          , 1
+                          )
+/
+commit
+/]]></endOfScript>
+<shouldGeneratescript>true</shouldGeneratescript>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="clie_id" id="4011105B-977D-47AF-DEF8-0425213AA578">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-03 12:50:29 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<autoIncrementSequenceName>clie_seq</autoIncrementSequenceName>
+<autoIncrementTriggerName>trg_clie</autoIncrementTriggerName>
+</Column>
+<Column name="dt_cad" id="0FD1C286-EEF5-AB83-66DF-97AB03872CC2">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-03 12:50:45 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="sit" id="BC22D8D0-4F59-BD82-9A7B-459DAB1D43B6">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-03 12:51:05 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>1</dataTypePrecision>
+<ownDataTypeParameters>,1,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="pessoa_id" id="02F1E9E6-3A09-F031-AA20-F3B15B42A706">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-03 12:53:30 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>15</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="D8013501-709B-BC7F-5CBD-34ECE7CD36FB" referredColumn="F09B9E0E-C933-A0F4-BF70-A9621223FD60"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="ECEF87A6-1629-B579-9224-81C9E2B1AE54" name="clie_pk">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-03 12:50:29 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="4011105B-977D-47AF-DEF8-0425213AA578"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="4F069CB9-6071-AD9B-BA79-AE3F95A64B4A" name="clie_pessoa_fk_i">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-03 13:36:52 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="02F1E9E6-3A09-F031-AA20-F3B15B42A706"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="E35C5F38-4862-E1DC-CD08-70462C0B4748" name="clie_pessoa_fk">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-03 12:53:30 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="02F1E9E6-3A09-F031-AA20-F3B15B42A706"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+<tableCheckConstraints itemClass="oracle.dbtools.crest.model.design.constraint.TableLevelConstraint">
+<tableCheckConstraint name="clie_sit_ck" directorySegmentName="seg_0" id="5102184F-AB03-008F-B35A-EC97C83A7408">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-03 13:52:06 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<rule><![CDATA[sit in (0,1)]]></rule>
+</tableCheckConstraint>
+</tableCheckConstraints>
+</Table>

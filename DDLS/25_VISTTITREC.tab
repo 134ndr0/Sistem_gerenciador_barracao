@@ -1,0 +1,28 @@
+CREATE TABLE vist_tit_rec (
+    visttitrec_id NUMBER(10) NOT NULL,
+    vlr           NUMBER(10, 2) NOT NULL,
+    dt_pag        DATE NOT NULL,
+    titrec_id     NUMBER(10) NOT NULL
+);
+
+CREATE INDEX visttitrec_titec_fk_i ON
+    vist_tit_rec (
+        titrec_id
+    ASC );
+
+ALTER TABLE vist_tit_rec ADD CONSTRAINT visttitrec_pk PRIMARY KEY ( visttitrec_id );
+
+ALTER TABLE vist_tit_rec
+    ADD CONSTRAINT visttitrec_titec_fk FOREIGN KEY ( titrec_id )
+        REFERENCES tit_rec ( titrec_id );
+
+CREATE SEQUENCE visttitrec_seq START WITH 1 NOCACHE ORDER;
+
+CREATE OR REPLACE TRIGGER trg_visttitrec BEFORE
+    INSERT ON vist_tit_rec
+    FOR EACH ROW
+    WHEN ( new.visttitrec_id IS NULL )
+BEGIN
+    :new.visttitrec_id := visttitrec_seq.nextval;
+END;
+/

@@ -1,0 +1,155 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="7D537D48-BCD1-9E48-D737-0790D9F51AF1" name="endereco">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-05 20:35:13 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<ordsAlias>table_10</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="ender_id" id="2D301A33-6A25-26C0-7C5B-4F401A1D7152">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-05 20:36:07 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<autoIncrementSequenceName>ender_seq</autoIncrementSequenceName>
+<autoIncrementTriggerName>trg_ender</autoIncrementTriggerName>
+</Column>
+<Column name="descr" id="3935905A-3E33-A31A-47B6-4C263F48514D">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-06 12:38:03 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100</dataTypeSize>
+<ownDataTypeParameters>100,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="uf" id="89050111-7ED4-D112-8B5C-FC44FCB83B02">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-06 19:56:44 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>3</dataTypeSize>
+<ownDataTypeParameters>3,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="cep" id="41FD86CA-76B6-7616-15FD-6240F70F00E2">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-06 14:01:58 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>8</dataTypePrecision>
+<ownDataTypeParameters>,8,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="tpender_id" id="FE4A24D8-03D2-6433-675D-0391C48C3867">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-06 13:19:18 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="37E81459-9DC0-9A89-1E1F-09461512350B" referredColumn="CC5EA025-C390-8AC6-903F-7D0DF79247C0"/>
+</associations>
+</Column>
+<Column name="pessoa_id" id="1AFB76BB-79B7-42F4-3196-B73D6819D76A">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-06 13:20:17 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>15</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="E389884C-BAF5-8B3D-FF14-5E4FD206B202" referredColumn="F09B9E0E-C933-A0F4-BF70-A9621223FD60"/>
+</associations>
+</Column>
+<Column name="cidade" id="D524A524-FFBA-CE5D-DA63-39D09612D54B">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-21 20:13:32 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>60</dataTypeSize>
+<ownDataTypeParameters>60,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="83688847-2E61-9D1D-F35A-B3FE95AFE33B" name="endereco_pk">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-05 20:36:07 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="2D301A33-6A25-26C0-7C5B-4F401A1D7152"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="F9553E4B-2846-5D8D-64BC-ACD5006C228A" name="endereco_pessoa_fk_i">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-05 20:49:06 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="1AFB76BB-79B7-42F4-3196-B73D6819D76A"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="2A7C7F6B-6001-7294-A491-74547FAF02FE" name="endereco_tp_endereco_fk_i">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-06 13:23:42 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="FE4A24D8-03D2-6433-675D-0391C48C3867"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="CDBB8D20-1151-319C-B8D2-9BFF5FD784C9" name="endereco_tp_endereco_fk">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-06 13:19:18 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="FE4A24D8-03D2-6433-675D-0391C48C3867"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="C2EFA90F-29DF-E09A-8AC0-7B21EDB4FDF0" name="endereco_pessoa_fk">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-06 13:20:17 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="1AFB76BB-79B7-42F4-3196-B73D6819D76A"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

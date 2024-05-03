@@ -1,0 +1,118 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="86C67C24-9563-9563-1E7D-A39EC6CF84C0" name="pj">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-03 12:59:57 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<ordsAlias>table_4</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="pj_id" id="7583DFC6-A03D-FC96-13C2-42618832FA37">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-03 13:01:56 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<autoIncrementSequenceName>pj_seq</autoIncrementSequenceName>
+<autoIncrementTriggerName>trg_pj</autoIncrementTriggerName>
+</Column>
+<Column name="cnpj_raiz" id="8602C455-185E-B451-0C92-4A02AF17834B">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-03 13:05:15 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>8</dataTypePrecision>
+<ownDataTypeParameters>,8,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="cnpj_filial" id="92660457-F0C6-5211-F20E-7B44126E0D62">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-03 14:19:14 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>4</dataTypePrecision>
+<ownDataTypeParameters>,4,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="cnpj_dv" id="EE120D0B-6AA3-0877-71C5-B00C807239CF">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-03 14:19:35 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>2</dataTypePrecision>
+<ownDataTypeParameters>,2,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="pessoa_id" id="8977B2C4-3DDE-8BF6-F120-A5176CA5677C">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-03 13:07:49 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>15</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="9D2211EF-C8AD-7C36-4899-A477FE79ED4A" referredColumn="F09B9E0E-C933-A0F4-BF70-A9621223FD60"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="A605AAB3-475C-BA92-F41B-ABC2465283D6" name="pj_pk">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-03 13:01:56 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="7583DFC6-A03D-FC96-13C2-42618832FA37"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="E491274E-4B35-0232-87C7-CD7FF2B89DA4" name="pj2_uk">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-03 14:22:28 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="8602C455-185E-B451-0C92-4A02AF17834B"/>
+<colUsage columnID="92660457-F0C6-5211-F20E-7B44126E0D62"/>
+<colUsage columnID="EE120D0B-6AA3-0877-71C5-B00C807239CF"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="4B61BF11-7A71-5250-D2A1-5CA803C852BD" name="pj_pessoa_fk_i">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-03 13:34:37 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="8977B2C4-3DDE-8BF6-F120-A5176CA5677C"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="91A447ED-0988-EEF8-A8CD-139C3358A387" name="pj_pessoa_fk">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-03 13:07:49 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="8977B2C4-3DDE-8BF6-F120-A5176CA5677C"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

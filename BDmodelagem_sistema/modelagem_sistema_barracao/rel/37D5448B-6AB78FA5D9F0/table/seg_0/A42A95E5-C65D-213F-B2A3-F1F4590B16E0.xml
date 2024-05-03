@@ -1,0 +1,94 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="A42A95E5-C65D-213F-B2A3-F1F4590B16E0" name="produtor_rural">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-07 14:07:24 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<ordsAlias>table_12</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="prod_id" id="E485B4F1-2C02-BA52-2DBA-EBE1B437B478">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-07 14:08:33 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<autoIncrementSequenceName>produtorr_seq</autoIncrementSequenceName>
+<autoIncrementTriggerName>trg_produtorr</autoIncrementTriggerName>
+</Column>
+<Column name="dt_cad" id="29E5214B-4616-D786-BF14-2BC03EF4062F">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-07 14:08:54 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="sit" id="D1B73A55-2697-3E1E-6364-F17A1FCB698F">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-07 14:09:20 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>1</dataTypePrecision>
+<ownDataTypeParameters>,1,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="pessoa_id" id="713D388B-9D16-D6D0-9020-753702A7CD39">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-07 14:16:39 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>15</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="64218291-6687-8F60-B629-57119D27E59B" referredColumn="F09B9E0E-C933-A0F4-BF70-A9621223FD60"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="D9728075-CBF8-4B5B-6FD8-793674FEFC30" name="produtor_rural_pk">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-07 14:08:33 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="E485B4F1-2C02-BA52-2DBA-EBE1B437B478"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="44F77DDD-BD21-FE8A-0DF4-EA3B04478B93" name="produtorr_pessoa_fk_i">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-07 14:19:51 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="713D388B-9D16-D6D0-9020-753702A7CD39"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="8B3735D4-408E-9278-4360-DC31154C779F" name="produtorr_pessoa_fk">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-07 14:16:39 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="713D388B-9D16-D6D0-9020-753702A7CD39"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

@@ -1,0 +1,455 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Diagram class="oracle.dbtools.crest.swingui.relational.DPVRelational" name="ca-frutas" id="5E728B1D-10AE-4401-D77F-3104F0F05FE8">
+<createdBy>Mocho 02</createdBy>
+<modifiedBy>Mocho 02</modifiedBy>
+<createdTime>2023-07-03 12:44:25 UTC</createdTime>
+<autoRoute>false</autoRoute>
+<boxInbox>true</boxInbox>
+<showLegend>false</showLegend>
+<showLabels>false</showLabels>
+<showRelAttributes>false</showRelAttributes>
+<gridEnabled>false</gridEnabled>
+<showGrid>false</showGrid>
+<diagramColor>-1</diagramColor>
+<display>false</display>
+<notation>1</notation>
+<objectViews>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="01BC12B0-EED0-2ED1-53B8-AD9F87C9FC10" otype="Table" vid="95948E9E-2E3B-F47B-18C9-965B2755071F">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="1282" y="854" width="204" height="103"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="08148756-0734-34B7-0162-C1FDE51727DB" otype="Table" vid="E6FE86D5-C20E-1D9E-7E7A-601298091F19">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="3052" y="698" width="189" height="103"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="0FBA0225-18D6-0C79-7E53-6927BCC0EC28" otype="Table" vid="46546453-53E0-0A0D-12A9-FEB244514595">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="3129" y="1563" width="170" height="111"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="14599C41-E476-BB3E-E946-8DF08CBDBE8B" otype="Table" vid="A3B36665-BE4F-8E0B-A9EE-74133951BAE1">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="1557" y="1024" width="182" height="89"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="1A0082CA-B638-34A2-26C9-2BCDFC5CDD6A" otype="Table" vid="A7D95AA4-953D-4D82-359F-B111880818FF">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="2106" y="1589" width="170" height="111"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="31AA054D-2900-3A56-6CF3-B059552E75EF" otype="Table" vid="A1D41E66-CC38-03AE-B77E-F181F17427A5">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="2277" y="1882" width="170" height="111"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="3A0FC564-83E8-DA15-454B-7F92FE9FA1B5" otype="Table" vid="58155438-379E-CAA9-FF6D-A602C7BBDCF8">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="266" y="790" width="209" height="242"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="3F473B20-12FE-EEAC-806D-066E2AFFB6B4" otype="Table" vid="89496EA7-DB2E-4B50-CF3C-9A21E33F6433">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="2704" y="1737" width="195" height="199"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="41BD1349-ED4E-A971-6A28-971E985B6E8D" otype="Table" vid="14203675-9F70-7D8C-A718-1B79A860109E">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="384" y="108" width="255" height="241"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="41CACB85-9E13-72E6-6D39-CA93B5C74E94" otype="Table" vid="A7E79B80-9375-8709-9429-0028F0574408">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="1931" y="1164" width="171" height="143"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="45703FEA-D953-5194-FAD3-182BF08596B8" otype="Table" vid="14F9CD44-3A61-FC2A-E82D-13512FF88E45">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="1720" y="1812" width="170" height="111"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="5DCF6958-C59F-A76F-B954-1C751264E164" otype="Table" vid="FFEC8083-E70D-2D2E-6F6C-90B163B2F03D">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="464" y="1563" width="170" height="111"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="5F6AE836-AEF7-77CC-F33D-7600B231BE38" otype="Table" vid="BB86EA49-C3B1-34B0-BF0A-163A5E1497C8">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="1886" y="1646" width="170" height="111"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="681D4C4D-BEC6-82F3-888C-5C2609C8C2C6" otype="Table" vid="C0D3B14A-3D75-0BA8-8BFD-45BD1C92E37C">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="1240" y="1018" width="255" height="171"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="6F0F0B17-B128-D3E8-E06B-4EFB7505B09D" otype="Table" vid="883E9723-CFAB-6FE8-425C-A2A2C80F8E81">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="946" y="638" width="170" height="111"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="712A4D73-D6EC-3350-9A95-A8BEF4018415" otype="Table" vid="2E1299A3-E51E-234F-55CD-2E4D9774D63D">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="1151" y="2278" width="170" height="111"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="7D537D48-BCD1-9E48-D737-0790D9F51AF1" otype="Table" vid="FB3CACE0-79F7-1B6A-3032-6E30158EB8B4">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="3112" y="952" width="228" height="213"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="86C67C24-9563-9563-1E7D-A39EC6CF84C0" otype="Table" vid="1C828219-7804-1AC5-46E8-894D09E69F53">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="1263" y="313" width="217" height="170"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="9C2F545C-E55B-8CC7-42A5-8F003B9AA15E" otype="Table" vid="13094875-1A94-78BF-74C9-D4D5B79A074C">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="2355" y="1312" width="170" height="111"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="A42A95E5-C65D-213F-B2A3-F1F4590B16E0" otype="Table" vid="0237FBDF-C1AB-4DEF-C8F2-CC456934836C">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="1860" y="595" width="193" height="143"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="A5744996-C8A0-5E90-D7C5-7C315CA9C665" otype="Table" vid="B16CE498-E4C2-DE16-125F-744A8A103C38">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="1581" y="1153" width="171" height="143"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="B567941E-99CB-862A-72F0-AEF0E1DEACD5" otype="Table" vid="E1F54A3C-BFAC-4B46-D585-8392FCEC9BED">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="1825" y="2032" width="170" height="111"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="B5BB3E83-72CF-0145-C8AA-16309438DDA9" otype="Table" vid="4E749166-9140-E947-3C14-DB5C3DC96331">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="989" y="2015" width="186" height="105"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="BA9FE76F-A195-9D93-81B6-7A9980C51558" otype="Table" vid="6B748B67-CE5C-5D48-4B55-E1EBF7EAAD3B">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="3071" y="1283" width="192" height="103"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="C76C1B7D-B96D-1D8C-5133-27BD1BEE1B66" otype="Table" vid="92B44B6B-B60A-DD6A-B07A-292A53D231DA">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="2682" y="631" width="171" height="143"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="CC51748A-32B0-1C80-A59A-6FC592132CAE" otype="Table" vid="C78F1833-2D68-57D9-C2B9-C9FC1EB3FF0F">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="405" y="608" width="186" height="103"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="DCDA4BF2-4F37-C239-B240-BDAC7751F351" otype="Table" vid="3089D3F5-A5ED-D638-B48C-E52C4031E4C2">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="2127" y="1441" width="170" height="111"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="F085EFA4-0B82-C8E7-8350-9C4238908CCD" otype="Table" vid="BF6DAF6C-67D1-D7C2-16AC-89DCAF3431DD">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="804" y="2233" width="170" height="200"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="F5104BC6-5179-1DC9-A00D-21FF11A8D67E" otype="Table" vid="0A8D2E3D-1091-AE58-B3A5-37157A2DBE02">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="2059" y="102" width="210" height="170"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="FD6A2289-B9D9-80BE-6000-864573D673DC" otype="Table" vid="11526DD4-CF07-527A-C36D-3FE54426BED1">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="3194" y="1731" width="165" height="105"/>
+</OView>
+</objectViews>
+<connectors>
+<Connector class="oracle.dbtools.crest.swingui.relational.TVFKRelation" oid="0069AD12-7F7F-1AA7-0E5C-D8A2B9180148" otype="FKIndexAssociation" vid_source="4E749166-9140-E947-3C14-DB5C3DC96331" vid_target="58155438-379E-CAA9-FF6D-A602C7BBDCF8">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="1049" y="2015"/>
+<point x="444" y="1032"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.relational.TVFKRelation" oid="2AE78C47-9D22-2387-6046-0B7AD62CB275" otype="FKIndexAssociation" vid_source="4E749166-9140-E947-3C14-DB5C3DC96331" vid_target="14203675-9F70-7D8C-A718-1B79A860109E">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="1065" y="2015"/>
+<point x="548" y="349"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.relational.TVFKRelation" oid="33CCA5AF-ACEA-F15A-C749-C2CE47BB663F" otype="FKIndexAssociation" vid_source="2E1299A3-E51E-234F-55CD-2E4D9774D63D" vid_target="BF6DAF6C-67D1-D7C2-16AC-89DCAF3431DD">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="1151" y="2333"/>
+<point x="974" y="2333"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.relational.TVFKRelation" oid="37E81459-9DC0-9A89-1E1F-09461512350B" otype="FKIndexAssociation" vid_source="6B748B67-CE5C-5D48-4B55-E1EBF7EAAD3B" vid_target="FB3CACE0-79F7-1B6A-3032-6E30158EB8B4">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="3187" y="1283"/>
+<point x="3187" y="1165"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.relational.TVFKRelation" oid="4107F3BA-63E8-780B-F754-BA57B6CCC1E0" otype="FKIndexAssociation" vid_source="BB86EA49-C3B1-34B0-BF0A-163A5E1497C8" vid_target="FFEC8083-E70D-2D2E-6F6C-90B163B2F03D">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="1886" y="1660"/>
+<point x="634" y="1660"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.relational.TVFKRelation" oid="492D274C-3211-3673-4E25-C3877D91E39D" otype="FKIndexAssociation" vid_source="A1D41E66-CC38-03AE-B77E-F181F17427A5" vid_target="E1F54A3C-BFAC-4B46-D585-8392FCEC9BED">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="2277" y="1965"/>
+<point x="1995" y="2059"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.relational.TVFKRelation" oid="595906AD-85C7-5D50-59D6-FE95649D4B7D" otype="FKIndexAssociation" vid_source="FB3CACE0-79F7-1B6A-3032-6E30158EB8B4" vid_target="89496EA7-DB2E-4B50-CF3C-9A21E33F6433">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="3167" y="1165"/>
+<point x="2855" y="1737"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.relational.TVFKRelation" oid="5C58EAB0-565D-3EBD-0B07-6D462CD0B8FA" otype="FKIndexAssociation" vid_source="0237FBDF-C1AB-4DEF-C8F2-CC456934836C" vid_target="0A8D2E3D-1091-AE58-B3A5-37157A2DBE02">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="1987" y="595"/>
+<point x="2127" y="272"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.relational.TVFKRelation" oid="5CE9FA51-0B23-9CCB-4C90-A7CC9E19BAE2" otype="FKIndexAssociation" vid_source="C78F1833-2D68-57D9-C2B9-C9FC1EB3FF0F" vid_target="58155438-379E-CAA9-FF6D-A602C7BBDCF8">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="440" y="711"/>
+<point x="440" y="790"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.relational.TVFKRelation" oid="64067041-3EAC-D16D-E910-B880250A8A1D" otype="FKIndexAssociation" vid_source="0A8D2E3D-1091-AE58-B3A5-37157A2DBE02" vid_target="14203675-9F70-7D8C-A718-1B79A860109E">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="2059" y="190"/>
+<point x="639" y="190"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.relational.TVFKRelation" oid="64218291-6687-8F60-B629-57119D27E59B" otype="FKIndexAssociation" vid_source="A3B36665-BE4F-8E0B-A9EE-74133951BAE1" vid_target="0237FBDF-C1AB-4DEF-C8F2-CC456934836C">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="1682" y="1024"/>
+<point x="1901" y="738"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.relational.TVFKRelation" oid="6F8C8587-F9D5-C1D6-FBBD-5353FFFA5DD7" otype="FKIndexAssociation" vid_source="95948E9E-2E3B-F47B-18C9-965B2755071F" vid_target="C0D3B14A-3D75-0BA8-8BFD-45BD1C92E37C">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="1384" y="957"/>
+<point x="1384" y="1018"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.relational.TVFKRelation" oid="7C92426B-3D43-DA28-5D50-4252775CD3F6" otype="FKIndexAssociation" vid_source="89496EA7-DB2E-4B50-CF3C-9A21E33F6433" vid_target="A1D41E66-CC38-03AE-B77E-F181F17427A5">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="2704" y="1909"/>
+<point x="2447" y="1909"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.relational.TVFKRelation" oid="7F87D4B5-A96A-961E-56F7-B524AECB2661" otype="FKIndexAssociation" vid_source="0237FBDF-C1AB-4DEF-C8F2-CC456934836C" vid_target="883E9723-CFAB-6FE8-425C-A2A2C80F8E81">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="1860" y="688"/>
+<point x="1116" y="688"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.relational.TVFKRelation" oid="825E5E83-D824-FD7E-A9F3-7AED776C3680" otype="FKIndexAssociation" vid_source="3089D3F5-A5ED-D638-B48C-E52C4031E4C2" vid_target="A7D95AA4-953D-4D82-359F-B111880818FF">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="2201" y="1552"/>
+<point x="2201" y="1589"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.relational.TVFKRelation" oid="8756AA4A-1918-D362-18FE-EA12E9B61E67" otype="FKIndexAssociation" vid_source="A3B36665-BE4F-8E0B-A9EE-74133951BAE1" vid_target="C0D3B14A-3D75-0BA8-8BFD-45BD1C92E37C">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="1557" y="1068"/>
+<point x="1495" y="1068"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.relational.TVFKRelation" oid="906EDE14-5DF6-8B36-B0EE-E1C1299CCE32" otype="FKIndexAssociation" vid_source="89496EA7-DB2E-4B50-CF3C-9A21E33F6433" vid_target="58155438-379E-CAA9-FF6D-A602C7BBDCF8">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="2704" y="1799"/>
+<point x="475" y="950"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.relational.TVFKRelation" oid="91D54CDE-D28D-6EDC-F7C8-7DAF99DB859E" otype="FKIndexAssociation" vid_source="A1D41E66-CC38-03AE-B77E-F181F17427A5" vid_target="14F9CD44-3A61-FC2A-E82D-13512FF88E45">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="2277" y="1902"/>
+<point x="1890" y="1902"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.relational.TVFKRelation" oid="9D2211EF-C8AD-7C36-4899-A477FE79ED4A" otype="FKIndexAssociation" vid_source="A3B36665-BE4F-8E0B-A9EE-74133951BAE1" vid_target="1C828219-7804-1AC5-46E8-894D09E69F53">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="1629" y="1024"/>
+<point x="1406" y="483"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.relational.TVFKRelation" oid="A084FE45-78A3-6A79-5A7F-CB29B2D00044" otype="FKIndexAssociation" vid_source="A3B36665-BE4F-8E0B-A9EE-74133951BAE1" vid_target="B16CE498-E4C2-DE16-125F-744A8A103C38">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="1660" y="1113"/>
+<point x="1660" y="1153"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.relational.TVFKRelation" oid="A4D72F8F-132E-F006-B914-876CD6FB1FF4" otype="FKIndexAssociation" vid_source="C78F1833-2D68-57D9-C2B9-C9FC1EB3FF0F" vid_target="14203675-9F70-7D8C-A718-1B79A860109E">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="498" y="608"/>
+<point x="498" y="349"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.relational.TVFKRelation" oid="B2EBE7ED-2513-68DB-159C-8D9666C6F780" otype="FKIndexAssociation" vid_source="FB3CACE0-79F7-1B6A-3032-6E30158EB8B4" vid_target="BB86EA49-C3B1-34B0-BF0A-163A5E1497C8">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="3112" y="1116"/>
+<point x="2056" y="1657"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.relational.TVFKRelation" oid="B7303AA5-0B9C-C8F2-CDC4-8204460AA764" otype="FKIndexAssociation" vid_source="A3B36665-BE4F-8E0B-A9EE-74133951BAE1" vid_target="A7E79B80-9375-8709-9429-0028F0574408">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="1739" y="1109"/>
+<point x="1931" y="1196"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.relational.TVFKRelation" oid="B881D851-20D2-E225-4DE6-1C73350A3AF2" otype="FKIndexAssociation" vid_source="3089D3F5-A5ED-D638-B48C-E52C4031E4C2" vid_target="13094875-1A94-78BF-74C9-D4D5B79A074C">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="2297" y="1448"/>
+<point x="2355" y="1415"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.relational.TVFKRelation" oid="BBE5B907-73B0-024D-9AD7-9F23EE177352" otype="FKIndexAssociation" vid_source="4E749166-9140-E947-3C14-DB5C3DC96331" vid_target="883E9723-CFAB-6FE8-425C-A2A2C80F8E81">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="1037" y="2015"/>
+<point x="1037" y="749"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.relational.TVFKRelation" oid="BCE7DF54-B9D1-CE4A-F2C7-490AEDDA84A6" otype="FKIndexAssociation" vid_source="0A8D2E3D-1091-AE58-B3A5-37157A2DBE02" vid_target="3089D3F5-A5ED-D638-B48C-E52C4031E4C2">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="2198" y="272"/>
+<point x="2198" y="1441"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.relational.TVFKRelation" oid="C2B2583D-2145-86CD-17E1-8E4FB17110E5" otype="FKIndexAssociation" vid_source="0237FBDF-C1AB-4DEF-C8F2-CC456934836C" vid_target="FFEC8083-E70D-2D2E-6F6C-90B163B2F03D">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="1860" y="731"/>
+<point x="631" y="1563"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.relational.TVFKRelation" oid="C5EA3E2E-AD33-3A2D-5B27-0DA88E9F12B2" otype="FKIndexAssociation" vid_source="C78F1833-2D68-57D9-C2B9-C9FC1EB3FF0F" vid_target="883E9723-CFAB-6FE8-425C-A2A2C80F8E81">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="591" y="674"/>
+<point x="946" y="674"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.relational.TVFKRelation" oid="CE6C4565-8560-FC0B-BFA1-09EBDE8D30BA" otype="FKIndexAssociation" vid_source="92B44B6B-B60A-DD6A-B07A-292A53D231DA" vid_target="BB86EA49-C3B1-34B0-BF0A-163A5E1497C8">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="2710" y="774"/>
+<point x="2015" y="1646"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.relational.TVFKRelation" oid="CF09D12E-2E94-FAF0-F0A2-4708418CB9E8" otype="FKIndexAssociation" vid_source="BB86EA49-C3B1-34B0-BF0A-163A5E1497C8" vid_target="A1D41E66-CC38-03AE-B77E-F181F17427A5">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="2056" y="1752"/>
+<point x="2277" y="1886"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.relational.TVFKRelation" oid="D7C4110B-22F6-3BC7-F0AD-0044B7AB8A96" otype="FKIndexAssociation" vid_source="92B44B6B-B60A-DD6A-B07A-292A53D231DA" vid_target="89496EA7-DB2E-4B50-CF3C-9A21E33F6433">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="2778" y="774"/>
+<point x="2778" y="1737"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.relational.TVFKRelation" oid="D8013501-709B-BC7F-5CBD-34ECE7CD36FB" otype="FKIndexAssociation" vid_source="A3B36665-BE4F-8E0B-A9EE-74133951BAE1" vid_target="92B44B6B-B60A-DD6A-B07A-292A53D231DA">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="1739" y="1038"/>
+<point x="2682" y="730"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.relational.TVFKRelation" oid="E389884C-BAF5-8B3D-FF14-5E4FD206B202" otype="FKIndexAssociation" vid_source="A3B36665-BE4F-8E0B-A9EE-74133951BAE1" vid_target="FB3CACE0-79F7-1B6A-3032-6E30158EB8B4">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="1739" y="1068"/>
+<point x="3112" y="1068"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.relational.TVFKRelation" oid="EE273EF3-5A47-8FC7-D994-05F9E4FF023D" otype="FKIndexAssociation" vid_source="89496EA7-DB2E-4B50-CF3C-9A21E33F6433" vid_target="46546453-53E0-0A0D-12A9-FEB244514595">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="2899" y="1784"/>
+<point x="3129" y="1663"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.relational.TVFKRelation" oid="F8265D6F-5BB2-8A3A-8FFB-6AAAC98321F1" otype="FKIndexAssociation" vid_source="C78F1833-2D68-57D9-C2B9-C9FC1EB3FF0F" vid_target="FFEC8083-E70D-2D2E-6F6C-90B163B2F03D">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="527" y="711"/>
+<point x="527" y="1563"/>
+</points>
+</Connector>
+</connectors>
+</Diagram>

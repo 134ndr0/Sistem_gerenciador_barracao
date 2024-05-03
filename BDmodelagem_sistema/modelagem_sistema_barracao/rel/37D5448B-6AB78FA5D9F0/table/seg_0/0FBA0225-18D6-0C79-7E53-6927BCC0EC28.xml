@@ -1,0 +1,98 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="0FBA0225-18D6-0C79-7E53-6927BCC0EC28" name="cond_parc">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-08-23 15:12:24 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<ordsAlias>table_28</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="condparc_id" id="8B51E331-A5B4-9FE2-9227-DD54450F7514">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-08-23 15:13:21 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="qtde_parc" id="7A0C2508-C23E-1351-2C6B-49C255B67D2A">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-08-23 15:12:46 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="vlr_parc" id="20ABC0AB-1B7E-50C9-ED3C-97B3727C53BC">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-08-23 15:12:46 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,10,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="dt_rec" id="FB158205-629E-583E-E595-4B3AA3EA9A29">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-08-23 15:13:21 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>2</dataTypePrecision>
+<ownDataTypeParameters>,2,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="venda_id" id="214148F0-D41D-9AA2-DB92-48930FA6204D">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-08-23 15:14:14 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="EE273EF3-5A47-8FC7-D994-05F9E4FF023D" referredColumn="1F7A67E9-6FF8-1094-FB82-6FA4964A870E"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="394AAD11-84A3-7B7F-859F-3BE3E81BD7CA" name="condparc_pk">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-08-23 15:13:21 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="8B51E331-A5B4-9FE2-9227-DD54450F7514"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="9CAADEF9-0B76-3642-C7CB-C5B368B8C0F4" name="condparc_venda_fk">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-08-23 15:14:14 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="214148F0-D41D-9AA2-DB92-48930FA6204D"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

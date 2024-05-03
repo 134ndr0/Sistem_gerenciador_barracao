@@ -1,0 +1,16 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="64067041-3EAC-D16D-E910-B880250A8A1D" containerWithKeyObject="41BD1349-ED4E-A971-6A28-971E985B6E8D" localFKIndex="15A1C8A7-BDE9-9BC4-5E30-FAF52DB8F5D6" name="itempedcom_pedcompra_fk">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-12 12:30:51 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<referredTableLongName>ped_compra</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>F5104BC6-5179-1DC9-A00D-21FF11A8D67E</referredTableID>
+<keyObject>0DA5DDFA-49A5-14E7-A293-5F088A12EA09</keyObject>
+<referredKeyID>0DA5DDFA-49A5-14E7-A293-5F088A12EA09</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>pedcompra_id</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

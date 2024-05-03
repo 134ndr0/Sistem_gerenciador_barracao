@@ -1,0 +1,50 @@
+CREATE TABLE clie (
+    clie_id   NUMBER(10) NOT NULL,
+    dt_cad    DATE NOT NULL,
+    sit       NUMBER(1) NOT NULL,
+    pessoa_id NUMBER(15) NOT NULL
+);
+
+CREATE INDEX clie_pessoa_fk_i ON
+    clie (
+        pessoa_id
+    ASC );
+
+ALTER TABLE clie
+    ADD CONSTRAINT clie_sit_ck CHECK ( sit IN ( 0, 1 ) );
+
+ALTER TABLE clie ADD CONSTRAINT clie_pk PRIMARY KEY ( clie_id );
+
+ALTER TABLE clie
+    ADD CONSTRAINT clie_pessoa_fk FOREIGN KEY ( pessoa_id )
+        REFERENCES pessoa ( pessoa_id );
+
+CREATE SEQUENCE clie_seq START WITH 1 NOCACHE ORDER;
+
+CREATE OR REPLACE TRIGGER trg_clie BEFORE
+    INSERT ON clie
+    FOR EACH ROW
+    WHEN ( new.clie_id IS NULL )
+BEGIN
+    :new.clie_id := clie_seq.nextval;
+END;
+/
+
+INSERT INTO dominio VALUES (
+    dominio_seq.NEXTVAL,
+    'CLIE.SIT',
+    'INATIVO',
+    0
+)
+/
+
+INSERT INTO dominio VALUES (
+    dominio_seq.NEXTVAL,
+    'CLIE.SIT',
+    'ATIVO',
+    1
+)
+/
+
+COMMIT
+/

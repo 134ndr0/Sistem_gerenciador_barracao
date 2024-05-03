@@ -1,0 +1,16 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="37E81459-9DC0-9A89-1E1F-09461512350B" containerWithKeyObject="7D537D48-BCD1-9E48-D737-0790D9F51AF1" localFKIndex="CDBB8D20-1151-319C-B8D2-9BFF5FD784C9" name="endereco_tp_endereco_fk">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-06 13:19:18 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<referredTableLongName>tp_endereco</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>BA9FE76F-A195-9D93-81B6-7A9980C51558</referredTableID>
+<keyObject>2545F084-B490-AACE-9218-35E550F3BAAC</keyObject>
+<referredKeyID>2545F084-B490-AACE-9218-35E550F3BAAC</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>tpender_id</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

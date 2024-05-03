@@ -1,0 +1,157 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="5F6AE836-AEF7-77CC-F33D-7600B231BE38" name="fretes">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-12-29 16:38:41 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<ordsAlias>table_29</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="fretes_id" id="B5EF52C8-31EB-5A49-9DAA-96A470D52A75">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-12-29 16:39:29 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<autoIncrementSequenceName>fretes_seq</autoIncrementSequenceName>
+<autoIncrementTriggerName>trg_fretes</autoIncrementTriggerName>
+</Column>
+<Column name="dt_incl" id="DD9DBC06-A8AA-3BF6-6E74-4B7F4845A313">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-12-29 16:40:33 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="dt_entrega" id="3FD87844-20EE-FDA9-E236-4F7A636C1D34">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-12-29 16:40:55 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="obs" id="0CE1341D-6A6F-F6FA-BDA8-4F40596F872B">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-12-29 16:42:38 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>200</dataTypeSize>
+<ownDataTypeParameters>200,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="clie_id" id="018B37B2-A69F-EE9B-348A-8C51B246B05C">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-12-29 16:45:28 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="CE6C4565-8560-FC0B-BFA1-09EBDE8D30BA" referredColumn="4011105B-977D-47AF-DEF8-0425213AA578"/>
+</associations>
+</Column>
+<Column name="ender_id" id="FA3CBE1C-398F-FF6D-771C-9A8314C354A4">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2024-01-09 18:10:40 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="B2EBE7ED-2513-68DB-159C-8D9666C6F780" referredColumn="2D301A33-6A25-26C0-7C5B-4F401A1D7152"/>
+</associations>
+</Column>
+<Column name="sit" id="0414C273-2063-2DC9-B196-0030B8B9B9E0">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2024-01-09 18:12:20 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>2</dataTypePrecision>
+<ownDataTypeParameters>,2,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="D52A8080-8978-65B6-F9E2-81A4A00A2A46" name="fretes_pk">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-12-29 16:39:29 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="B5EF52C8-31EB-5A49-9DAA-96A470D52A75"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="44BA110C-0BF7-76C5-853D-CDDBCA327628" name="fretes_clie_fk_i">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-12-29 16:57:25 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="018B37B2-A69F-EE9B-348A-8C51B246B05C"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="77727DAB-7764-F33E-74B9-1AD2F401F3FC" name="fretes_produtorrural_fk_i">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-12-29 16:58:00 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<isSurrogateKey>false</isSurrogateKey>
+</ind_PK_UK>
+<ind_PK_UK id="391EED0A-3DDA-861C-4AAC-031B8E6B3D49" name="fretes_endereco_fk_i">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2024-01-09 18:11:51 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="FA3CBE1C-398F-FF6D-771C-9A8314C354A4"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="51C2EBAA-FA73-A3CE-5ACB-08A0BFDA5473" name="fretes_clie_fk">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-12-29 16:45:28 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="018B37B2-A69F-EE9B-348A-8C51B246B05C"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="486CCD7F-E802-8EA9-A541-0FF048823B16" name="fretes_endereco_fk">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2024-01-09 18:10:40 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="FA3CBE1C-398F-FF6D-771C-9A8314C354A4"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

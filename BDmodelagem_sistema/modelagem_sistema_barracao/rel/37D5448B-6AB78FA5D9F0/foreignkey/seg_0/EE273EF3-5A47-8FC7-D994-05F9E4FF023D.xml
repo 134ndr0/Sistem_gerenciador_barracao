@@ -1,0 +1,16 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="EE273EF3-5A47-8FC7-D994-05F9E4FF023D" containerWithKeyObject="0FBA0225-18D6-0C79-7E53-6927BCC0EC28" localFKIndex="9CAADEF9-0B76-3642-C7CB-C5B368B8C0F4" name="condparc_venda_fk">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-08-23 15:14:14 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<referredTableLongName>venda</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>3F473B20-12FE-EEAC-806D-066E2AFFB6B4</referredTableID>
+<keyObject>2F0BAC1C-F4A7-3475-322B-65ECA88BA49F</keyObject>
+<referredKeyID>2F0BAC1C-F4A7-3475-322B-65ECA88BA49F</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>venda_id</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

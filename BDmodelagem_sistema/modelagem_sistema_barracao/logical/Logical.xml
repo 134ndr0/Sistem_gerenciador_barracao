@@ -1,0 +1,7 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<LogicalDesign class="oracle.dbtools.crest.model.design.logical.LogicalDesign" name="Logical" id="946889EC-8D07-7B16-698B-CFAFD9D4183E" mainViewID="05C9F744-7447-FC88-BEDA-14D368275630">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-03 12:44:09 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+</LogicalDesign>

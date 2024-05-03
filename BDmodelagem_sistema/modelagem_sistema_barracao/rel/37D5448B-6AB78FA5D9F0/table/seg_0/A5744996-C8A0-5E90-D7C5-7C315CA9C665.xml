@@ -1,0 +1,94 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="A5744996-C8A0-5E90-D7C5-7C315CA9C665" name="pf">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-03 13:09:04 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<ordsAlias>table_7</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="pf_id" id="B5A1FE8A-2F7D-76A5-9E58-662ACD800294">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-03 13:09:40 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<autoIncrementSequenceName>pf_seq</autoIncrementSequenceName>
+<autoIncrementTriggerName>trg_pf</autoIncrementTriggerName>
+</Column>
+<Column name="cpf" id="FE33D3D1-A940-BC02-CB6D-DD2218F8CA5B">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-03 13:10:33 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>11</dataTypePrecision>
+<ownDataTypeParameters>,11,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="pessoa_id" id="6F5CF6EF-3182-5C0D-B7F7-57657F89B558">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-03 13:19:07 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>15</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="A084FE45-78A3-6A79-5A7F-CB29B2D00044" referredColumn="F09B9E0E-C933-A0F4-BF70-A9621223FD60"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="8C357B43-58F8-B1F6-76D3-C9EFBC2914D1" name="pf_pk">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-03 13:09:40 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="B5A1FE8A-2F7D-76A5-9E58-662ACD800294"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="D081867F-2A25-40F4-0F92-9A900A0F35FD" name="pf2_uk">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-03 13:42:50 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="FE33D3D1-A940-BC02-CB6D-DD2218F8CA5B"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="2E0F7FA5-510F-C976-9642-28BC3AFAE990" name="pf_pessoa_fk_i">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-03 13:35:46 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="6F5CF6EF-3182-5C0D-B7F7-57657F89B558"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="9F1F0471-BEE7-D116-A948-0B9887481157" name="pf_pessoa_fk">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-03 13:19:07 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="6F5CF6EF-3182-5C0D-B7F7-57657F89B558"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

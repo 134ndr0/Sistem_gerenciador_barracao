@@ -1,0 +1,16 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="91D54CDE-D28D-6EDC-F7C8-7DAF99DB859E" containerWithKeyObject="45703FEA-D953-5194-FAD3-182BF08596B8" localFKIndex="EE38C69A-1415-0570-A31C-C2668F4BD9E1" name="parctitrec_titrec_fk">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-08-22 13:32:57 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<referredTableLongName>tit_rec</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>31AA054D-2900-3A56-6CF3-B059552E75EF</referredTableID>
+<keyObject>4EFEC39A-E92E-5949-2C45-5C19B4A6C3AE</keyObject>
+<referredKeyID>4EFEC39A-E92E-5949-2C45-5C19B4A6C3AE</referredKeyID>
+<mandatory>false</mandatory>
+<refColNames>titarec_id</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

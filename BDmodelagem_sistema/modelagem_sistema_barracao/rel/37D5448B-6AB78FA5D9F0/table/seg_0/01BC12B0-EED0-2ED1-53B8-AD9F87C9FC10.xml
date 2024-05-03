@@ -1,0 +1,71 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="01BC12B0-EED0-2ED1-53B8-AD9F87C9FC10" name="tipo_meio_comunic">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-03 14:49:58 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<ordsAlias>table_12</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="tpmeiocom_id" id="18ACAFDA-75B6-9E1B-D39D-EBA63D21D0F6">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-03 15:01:52 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<autoIncrementSequenceName>tpmeiocom_seq</autoIncrementSequenceName>
+<autoIncrementTriggerName>trg_tpmeiocom</autoIncrementTriggerName>
+</Column>
+<Column name="cd" id="E17E45DA-E619-7170-0544-256A78F93564">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-03 17:14:07 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>2</dataTypePrecision>
+<ownDataTypeParameters>,2,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="descr" id="00D85AD7-90CC-B24D-121E-4B6EE768BC6B">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-03 17:14:24 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>60</dataTypeSize>
+<ownDataTypeParameters>60,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="683BBE9B-F420-7A05-4297-91E275E7EE87" name="tpmeiocom_pk">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-03 15:01:52 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="18ACAFDA-75B6-9E1B-D39D-EBA63D21D0F6"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="53B7F764-A617-6DCD-AA16-E876FA1A9894" name="tpmeiocom2_uk">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-03 17:16:10 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="E17E45DA-E619-7170-0544-256A78F93564"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

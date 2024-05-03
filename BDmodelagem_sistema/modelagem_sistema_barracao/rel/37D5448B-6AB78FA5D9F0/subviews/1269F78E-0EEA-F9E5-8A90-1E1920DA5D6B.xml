@@ -1,0 +1,41 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Diagram class="oracle.dbtools.crest.swingui.relational.DPVRelationalSubView" name="ITEM_FRT - Item_fretes" id="1269F78E-0EEA-F9E5-8A90-1E1920DA5D6B">
+<createdBy>Mocho 02</createdBy>
+<modifiedBy>Mocho 02</modifiedBy>
+<createdTime>2023-12-29 16:50:02 UTC</createdTime>
+<autoRoute>false</autoRoute>
+<boxInbox>true</boxInbox>
+<showLegend>false</showLegend>
+<showLabels>false</showLabels>
+<showRelAttributes>false</showRelAttributes>
+<gridEnabled>false</gridEnabled>
+<showGrid>false</showGrid>
+<diagramColor>-1</diagramColor>
+<display>false</display>
+<notation>1</notation>
+<objectViews>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="5DCF6958-C59F-A76F-B954-1C751264E164" otype="Table" vid="677049FB-2489-950A-372F-E09B0C388F41">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="331" y="133" width="201" height="184"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="B5BB3E83-72CF-0145-C8AA-16309438DDA9" otype="Table" vid="85EC2641-62A0-9341-2947-4AA89CAEE288">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="646" y="221" width="186" height="102"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="CC51748A-32B0-1C80-A59A-6FC592132CAE" otype="Table" vid="2DE7CCFC-AADC-0E4F-2BE0-54D21F778A75">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="645" y="103" width="186" height="102"/>
+</OView>
+</objectViews>
+<connectors>
+<Connector class="oracle.dbtools.crest.swingui.relational.TVFKRelation" oid="F8265D6F-5BB2-8A3A-8FFB-6AAAC98321F1" otype="FKIndexAssociation" vid_source="2DE7CCFC-AADC-0E4F-2BE0-54D21F778A75" vid_target="677049FB-2489-950A-372F-E09B0C388F41">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="645" y="169"/>
+<point x="532" y="169"/>
+</points>
+</Connector>
+</connectors>
+</Diagram>

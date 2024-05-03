@@ -1,0 +1,26 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Diagram class="oracle.dbtools.crest.swingui.relational.DPVRelationalSubView" name="PROD - Produtos" id="907FEF5F-D23A-109D-24DE-AC0B4C093569">
+<createdBy>Mocho 02</createdBy>
+<modifiedBy>Mocho 02</modifiedBy>
+<createdTime>2023-07-10 20:41:46 UTC</createdTime>
+<autoRoute>false</autoRoute>
+<boxInbox>true</boxInbox>
+<showLegend>false</showLegend>
+<showLabels>false</showLabels>
+<showRelAttributes>false</showRelAttributes>
+<gridEnabled>false</gridEnabled>
+<showGrid>false</showGrid>
+<diagramColor>-1</diagramColor>
+<display>false</display>
+<notation>1</notation>
+<objectViews>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="B5BB3E83-72CF-0145-C8AA-16309438DDA9" otype="Table" vid="CE2E411A-319E-BD83-A67C-5001BD67D81E">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="220" y="97" width="186" height="102"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="FD6A2289-B9D9-80BE-6000-864573D673DC" otype="Table" vid="E66D996F-0D9E-343D-488C-8BD152C641D6">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="585" y="109" width="165" height="102"/>
+</OView>
+</objectViews>
+</Diagram>

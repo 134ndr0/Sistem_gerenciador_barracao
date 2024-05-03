@@ -1,0 +1,31 @@
+CREATE TABLE parc_tit_rec (
+    parctitrec_id NUMBER(10) NOT NULL,
+    dt_venc       DATE NOT NULL,
+    dt_cad        DATE NOT NULL,
+    vlr           NUMBER(10, 2) NOT NULL,
+    titrec_id     NUMBER(10),
+    dt_pg         DATE,
+    vlr_pg        NUMBER(10, 2)
+);
+
+CREATE INDEX parctitrec_titrec_fk_i ON
+    parc_tit_rec (
+        titrec_id
+    ASC );
+
+ALTER TABLE parc_tit_rec ADD CONSTRAINT parctitrec_pk PRIMARY KEY ( parctitrec_id );
+
+ALTER TABLE parc_tit_rec
+    ADD CONSTRAINT parctitrec_titrec_fk FOREIGN KEY ( titrec_id )
+        REFERENCES tit_rec ( titrec_id );
+
+CREATE SEQUENCE parctitrec_seq START WITH 1 NOCACHE ORDER;
+
+CREATE OR REPLACE TRIGGER trg_parctitrec BEFORE
+    INSERT ON parc_tit_rec
+    FOR EACH ROW
+    WHEN ( new.parctitrec_id IS NULL )
+BEGIN
+    :new.parctitrec_id := parctitrec_seq.nextval;
+END;
+/

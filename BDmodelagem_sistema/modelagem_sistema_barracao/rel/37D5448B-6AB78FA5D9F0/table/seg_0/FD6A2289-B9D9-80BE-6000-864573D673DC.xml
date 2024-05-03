@@ -1,0 +1,71 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="FD6A2289-B9D9-80BE-6000-864573D673DC" name="cat">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-10 21:30:05 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<ordsAlias>table_21</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="cat_id" id="85C196A6-3E41-CCA8-A02B-8F221EDABA53">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-10 21:30:34 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<autoIncrementSequenceName>catprod_seq</autoIncrementSequenceName>
+<autoIncrementTriggerName>trg_catprod</autoIncrementTriggerName>
+</Column>
+<Column name="cd" id="CFD615CE-7123-24F5-EE18-FC2CED6BF921">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-10 21:30:34 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="descr" id="CAAE245F-56A4-937C-A612-535660599D6E">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-10 21:31:44 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="932012DF-8E5E-C4A8-59BB-7E43A5CCB782" name="catprod_pk">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-10 21:30:34 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="85C196A6-3E41-CCA8-A02B-8F221EDABA53"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="B1D6797D-4175-91E8-E121-4B6160700230" name="cat2_uk">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-11 14:49:58 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="CFD615CE-7123-24F5-EE18-FC2CED6BF921"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

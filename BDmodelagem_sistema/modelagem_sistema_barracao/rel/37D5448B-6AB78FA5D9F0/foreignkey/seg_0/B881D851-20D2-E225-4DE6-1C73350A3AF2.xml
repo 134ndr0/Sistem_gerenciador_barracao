@@ -1,0 +1,16 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="B881D851-20D2-E225-4DE6-1C73350A3AF2" containerWithKeyObject="9C2F545C-E55B-8CC7-42A5-8F003B9AA15E" localFKIndex="7ADD477D-D054-DD38-6EBD-023EE05EA030" name="parctitpag_titpag_fk">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-08-22 12:11:55 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<referredTableLongName>tit_pag</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>DCDA4BF2-4F37-C239-B240-BDAC7751F351</referredTableID>
+<keyObject>A8AC875C-0C3F-1C42-F007-23AAA19F531E</keyObject>
+<referredKeyID>A8AC875C-0C3F-1C42-F007-23AAA19F531E</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>titpag_id</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

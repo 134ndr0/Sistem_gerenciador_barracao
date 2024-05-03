@@ -1,0 +1,35 @@
+CREATE TABLE ped_compra (
+    pedcompra_id NUMBER(10) NOT NULL,
+    dt_compra    DATE NOT NULL,
+    dt_entrega   DATE,
+    numero_ped   NUMBER(10) NOT NULL,
+    obs          VARCHAR2(500),
+    prod_id      NUMBER(10) NOT NULL,
+    sit          NUMBER(3) NOT NULL,
+    tp_pag       NUMBER(2) NOT NULL,
+    pri_parc     DATE,
+    qtde_parc    NUMBER(10),
+    period_parc  NUMBER(4)
+);
+
+CREATE INDEX pedcompra_produtorr_fk_i ON
+    ped_compra (
+        prod_id
+    ASC );
+
+ALTER TABLE ped_compra ADD CONSTRAINT pedcompra_pk PRIMARY KEY ( pedcompra_id );
+
+ALTER TABLE ped_compra
+    ADD CONSTRAINT pedcompra_produtorr_fk FOREIGN KEY ( prod_id )
+        REFERENCES produtor_rural ( prod_id );
+
+CREATE SEQUENCE pedcompra_seq START WITH 1 NOCACHE ORDER;
+
+CREATE OR REPLACE TRIGGER trg_pedcompra BEFORE
+    INSERT ON ped_compra
+    FOR EACH ROW
+    WHEN ( new.pedcompra_id IS NULL )
+BEGIN
+    :new.pedcompra_id := pedcompra_seq.nextval;
+END;
+/

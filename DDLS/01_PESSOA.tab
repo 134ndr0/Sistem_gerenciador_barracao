@@ -1,0 +1,18 @@
+CREATE TABLE pessoa (
+    pessoa_id NUMBER(15) NOT NULL,
+    nome      VARCHAR2(60) NOT NULL,
+    nome_fant VARCHAR2(30)
+);
+
+ALTER TABLE pessoa ADD CONSTRAINT pessoa_pk PRIMARY KEY ( pessoa_id );
+
+CREATE SEQUENCE pessoa_seq START WITH 1 NOCACHE ORDER;
+
+CREATE OR REPLACE TRIGGER trg_pessoa BEFORE
+    INSERT ON pessoa
+    FOR EACH ROW
+    WHEN ( new.pessoa_id IS NULL )
+BEGIN
+    :new.pessoa_id := pessoa_seq.nextval;
+END;
+/

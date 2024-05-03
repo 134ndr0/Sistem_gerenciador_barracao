@@ -1,0 +1,40 @@
+CREATE TABLE venda (
+    venda_id     NUMBER(10) NOT NULL,
+    dt_venda     DATE NOT NULL,
+    dt_envio     DATE,
+    clie_id      NUMBER(10) NOT NULL,
+    numero_venda NUMBER(10),
+    obs          VARCHAR2(200),
+    tp_rec       NUMBER(2) NOT NULL,
+    period_parc  NUMBER(5),
+    pri_parc     DATE,
+    qtde_parc    NUMBER(10),
+    sit          NUMBER(3),
+    ender_id     NUMBER(10)
+);
+
+CREATE INDEX venda_clie_fk_i ON
+    venda (
+        clie_id
+    ASC );
+
+ALTER TABLE venda ADD CONSTRAINT venda_pk PRIMARY KEY ( venda_id );
+
+ALTER TABLE venda
+    ADD CONSTRAINT venda_clie_fk FOREIGN KEY ( clie_id )
+        REFERENCES clie ( clie_id );
+
+ALTER TABLE venda
+    ADD CONSTRAINT venda_endereco_fk FOREIGN KEY ( ender_id )
+        REFERENCES endereco ( ender_id );
+
+CREATE SEQUENCE venda_seq START WITH 1 NOCACHE ORDER;
+
+CREATE OR REPLACE TRIGGER trg_venda BEFORE
+    INSERT ON venda
+    FOR EACH ROW
+    WHEN ( new.venda_id IS NULL )
+BEGIN
+    :new.venda_id := venda_seq.nextval;
+END;
+/

@@ -1,0 +1,95 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="B567941E-99CB-862A-72F0-AEF0E1DEACD5" name="vist_tit_rec">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-08-28 17:30:51 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<ordsAlias>table_26</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="visttitrec_id" id="06C0CC64-0B07-6864-8D78-87DB4A580074">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-08-28 17:31:23 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<autoIncrementSequenceName>visttitrec_seq</autoIncrementSequenceName>
+<autoIncrementTriggerName>trg_visttitrec</autoIncrementTriggerName>
+</Column>
+<Column name="vlr" id="ABDBF276-E674-B9FB-78F7-7E2FEA7D1C89">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-08-28 17:31:44 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,10,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="dt_pag" id="10FAB550-49C7-4A0A-51AD-BDF147950237">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-08-28 17:32:12 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="titrec_id" id="BAEBF1CB-707A-575D-327C-DC0210308B43">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-08-28 18:10:56 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="492D274C-3211-3673-4E25-C3877D91E39D" referredColumn="3BAE3A85-6AD4-AAAF-99CB-A528D4563F8F"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="5E37B7E8-4CAF-AC1D-F974-01A2ADD0B35D" name="visttitrec_pk">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-08-28 17:31:23 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="06C0CC64-0B07-6864-8D78-87DB4A580074"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="7E023D94-00D8-60A0-6844-C1E5FF0E1B1B" name="visttitrec_titec_fk_i">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-08-28 18:12:29 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="BAEBF1CB-707A-575D-327C-DC0210308B43"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="4AE5B948-DDB9-0A26-083E-6A11170046E3" name="visttitrec_titec_fk">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-08-28 18:10:56 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="BAEBF1CB-707A-575D-327C-DC0210308B43"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

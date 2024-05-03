@@ -1,0 +1,19 @@
+CREATE TABLE dominio (
+    dominio_id NUMBER(10) NOT NULL,
+    dominio    VARCHAR2(30) NOT NULL,
+    descr      VARCHAR2(30) NOT NULL,
+    vlr        NUMBER(5) NOT NULL
+);
+
+ALTER TABLE dominio ADD CONSTRAINT dominio_pk PRIMARY KEY ( dominio_id );
+
+CREATE SEQUENCE dominio_seq START WITH 1 NOCACHE ORDER;
+
+CREATE OR REPLACE TRIGGER trg_dominio BEFORE
+    INSERT ON dominio
+    FOR EACH ROW
+    WHEN ( new.dominio_id IS NULL )
+BEGIN
+    :new.dominio_id := dominio_seq.nextval;
+END;
+/

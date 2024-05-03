@@ -1,0 +1,30 @@
+CREATE TABLE tit_pag (
+    titpag_id    NUMBER(10) NOT NULL,
+    vlr_ttl      NUMBER(10) NOT NULL,
+    pedcompra_id NUMBER(10) NOT NULL,
+    obs          VARCHAR2(200),
+    sit          NUMBER(4) NOT NULL,
+    dt_incl      DATE NOT NULL
+);
+
+CREATE INDEX titpag_pedcompra_fk_i ON
+    tit_pag (
+        pedcompra_id
+    ASC );
+
+ALTER TABLE tit_pag ADD CONSTRAINT titapagar_pk PRIMARY KEY ( titpag_id );
+
+ALTER TABLE tit_pag
+    ADD CONSTRAINT titpag_pedcompra_fk FOREIGN KEY ( pedcompra_id )
+        REFERENCES ped_compra ( pedcompra_id );
+
+CREATE SEQUENCE titapagar_seq START WITH 1 NOCACHE ORDER;
+
+CREATE OR REPLACE TRIGGER trg_titapagar BEFORE
+    INSERT ON tit_pag
+    FOR EACH ROW
+    WHEN ( new.titpag_id IS NULL )
+BEGIN
+    :new.titpag_id := titapagar_seq.nextval;
+END;
+/

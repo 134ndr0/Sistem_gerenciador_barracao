@@ -1,0 +1,97 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="F085EFA4-0B82-C8E7-8350-9C4238908CCD" name="config_empr">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-08-22 14:24:52 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<ordsAlias>table_26</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="configempr_id" id="32858656-BB21-94FA-2BE2-672988F05585">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-08-22 14:25:15 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<autoIncrementSequenceName>configempr_seq</autoIncrementSequenceName>
+<autoIncrementTriggerName>trg_configempr</autoIncrementTriggerName>
+</Column>
+<Column name="dias_alerta_venc_rec" id="67DAF65F-9989-F37A-858B-9BCA6BA7CFE1">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-08-22 14:29:41 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>2</dataTypePrecision>
+<ownDataTypeParameters>,2,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="dias_alerta_venc_pag" id="26D81FCE-9DE7-855E-68A7-D6749EDD004D">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-09-21 18:45:24 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>2</dataTypePrecision>
+<ownDataTypeParameters>,2,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="emprclie_id" id="A8E03A4F-7921-3EAD-0DC4-858FF1FB5009">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-09-05 18:24:05 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="33CCA5AF-ACEA-F15A-C749-C2CE47BB663F" referredColumn="58BE6CF5-71CA-DA7E-A8D7-3D2F9BF65922"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="0F18361C-5120-E534-7C64-8E22546B73DA" name="empr_pk">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-08-22 14:25:15 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="32858656-BB21-94FA-2BE2-672988F05585"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="9AC955D9-66F9-12C6-50C4-89A5858FD365" name="configempr_emprclie_fk_i">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-09-05 18:25:30 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="A8E03A4F-7921-3EAD-0DC4-858FF1FB5009"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="CE63AFBF-972F-58AB-A5DF-AE5481C61FD2" name="configempr_emprclie_fk">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-09-05 18:24:05 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="A8E03A4F-7921-3EAD-0DC4-858FF1FB5009"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

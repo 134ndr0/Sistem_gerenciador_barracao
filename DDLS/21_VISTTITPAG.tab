@@ -1,0 +1,23 @@
+CREATE TABLE vist_tit_pag (
+    visttitpag_id NUMBER(10) NOT NULL,
+    dt_pg         DATE NOT NULL,
+    vlr_pg        NUMBER(10, 2) NOT NULL,
+    titpag_id     NUMBER(10) NOT NULL
+);
+
+ALTER TABLE vist_tit_pag ADD CONSTRAINT vist_tit_pag_pk PRIMARY KEY ( visttitpag_id );
+
+ALTER TABLE vist_tit_pag
+    ADD CONSTRAINT visttitpag_titpag_fk FOREIGN KEY ( titpag_id )
+        REFERENCES tit_pag ( titpag_id );
+
+CREATE SEQUENCE visttitpag_seq START WITH 1 NOCACHE ORDER;
+
+CREATE OR REPLACE TRIGGER trg_visttitpag BEFORE
+    INSERT ON vist_tit_pag
+    FOR EACH ROW
+    WHEN ( new.visttitpag_id IS NULL )
+BEGIN
+    :new.visttitpag_id := visttitpag_seq.nextval;
+END;
+/

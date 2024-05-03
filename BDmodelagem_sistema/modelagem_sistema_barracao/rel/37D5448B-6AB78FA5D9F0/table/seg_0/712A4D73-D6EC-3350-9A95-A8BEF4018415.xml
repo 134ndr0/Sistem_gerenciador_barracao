@@ -1,0 +1,50 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="712A4D73-D6EC-3350-9A95-A8BEF4018415" name="empr_clie">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-09-05 18:20:50 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<ordsAlias>table_27</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="emprclie_id" id="58BE6CF5-71CA-DA7E-A8D7-3D2F9BF65922">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-09-05 18:21:17 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<autoIncrementSequenceName>emprclie_seq</autoIncrementSequenceName>
+<autoIncrementTriggerName>trg_emprclie</autoIncrementTriggerName>
+</Column>
+<Column name="nome_empr" id="D47FB704-EFD7-9FAE-9912-1336BB99BB5B">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-09-05 18:21:23 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100</dataTypeSize>
+<ownDataTypeParameters>100,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="5B7A02A1-C4D3-22D1-68A7-6F9F454A37AC" name="emprclie_pk">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-09-05 18:21:17 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="58BE6CF5-71CA-DA7E-A8D7-3D2F9BF65922"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

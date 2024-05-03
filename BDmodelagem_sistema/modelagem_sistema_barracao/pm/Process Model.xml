@@ -1,0 +1,7 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<ProcessModel class="oracle.dbtools.crest.model.design.process.ProcessModel" name="Process Model" id="73A7A7A9-5AB7-8554-9AB6-EFF2097DF293">
+<createdBy>Mocho 02</createdBy>
+<createdTime>2023-07-03 12:44:09 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+</ProcessModel>
