@@ -161,18 +161,18 @@ BEGIN
         vn_vlr_ttl := vn_vlr_pg_parc + vn_vlr_pg_vist;
                        
         htp.p('<br>');
-          htp.p('<div class="container border bg-light p-3">');
-             htp.p('<div class="row text-center">');
-                htp.p('<div class="col"> <h3> <strong> Quantidade de compras neste período. </strong> </h3> </div>');
-                htp.p('<div class="col"> <h3> <strong> Quantidade de gastos nas compras deste período.  </strong> </h3> </div>');
-                htp.p('<div class="col"> <h3> <strong> Produtor  </strong> </h3> </div>');
-             htp.p('</div>');
-             htp.p('<div class="row border text-center">');
-                htp.p('<div class="col"><span class="cor-texto2"><strong> <h3> '||vn_qtdecompras||' </h3> </strong></span></div>');
-                htp.p('<div class="col"><span class="cor-texto2"><strong> <h3> '||to_char(vn_vlr_ttl, 'fml999G999G990D00')||' </h3> </strong></span></div>');
-                htp.p('<div class="col"><span class="cor-texto2"><strong> <h3> '||UPPER(vv_nome_prod)||' </h3> </strong></span></div>');
-             htp.p('</div>');
-          htp.p('</div>');
+        htp.p('<div class="container border bg-light p-3">');
+           htp.p('<div class="row text-center">');
+              htp.p('<div class="col"> <h3> <strong> Quantidade de compras neste período. </strong> </h3> </div>');
+              htp.p('<div class="col"> <h3> <strong> Quantidade de gastos nas compras deste período.  </strong> </h3> </div>');
+              htp.p('<div class="col"> <h3> <strong> Produtor  </strong> </h3> </div>');
+           htp.p('</div>');
+           htp.p('<div class="row border text-center">');
+              htp.p('<div class="col"><span class="cor-texto2"><strong> <h3> '||vn_qtdecompras||' </h3> </strong></span></div>');
+              htp.p('<div class="col"><span class="cor-texto2"><strong> <h3> '||to_char(vn_vlr_ttl, 'fml999G999G990D00')||' </h3> </strong></span></div>');
+              htp.p('<div class="col"><span class="cor-texto2"><strong> <h3> '||UPPER(vv_nome_prod)||' </h3> </strong></span></div>');
+           htp.p('</div>');
+        htp.p('</div>');
       
       end if;                  
    end if;
