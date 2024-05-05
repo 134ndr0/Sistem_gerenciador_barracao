@@ -27,35 +27,41 @@ BEGIN
       
    else
       if en_clie_id is null then  ---se o filtro não for pelo cliente
-      
-         select count(ve.venda_id)      qtde_venda --conta quantas vendas foram feitas entre um perídodo de datas.
-           into vn_qtdevenda
-           from venda       ve
-              , item_venda  iv
-              , tit_rec     tr
-          where ve.dt_venda between en_dt_inic and en_dt_fim
-            and ve.venda_id  = iv.venda_id
-            and ve.sit       = 1 --concluído
-            and tr.venda_id  = ve.venda_id
-            and tr.sit       = 2;
-            
-            
-          select sum(vtr.vlr) vlr_visttitrec
-               , sum(ptr.vlr_pg) vlrttl_parctitrec
-            into vn_vlrpg_visttitrec
-               , vn_vlrpgttl_parctitrec              
-            from venda         ve
-               , tit_rec       tr
-               , vist_tit_rec  vtr
-               , parc_tit_rec  ptr
-           where ve.venda_id  = tr.venda_id
-             and tr.titrec_id = vtr.titrec_id (+)
-             and tr.titrec_id = ptr.titrec_id (+)
-             and ve.sit       = 1 --concluído
-             and tr.sit       = 2 -- pago
-             and ve.dt_venda between en_dt_inic and en_dt_fim;
-             
-         vn_lucro_ttl := vn_vlrpgttl_parctitrec + vn_vlrpg_visttitrec;
+         begin
+            select count(ve.venda_id)      qtde_venda --conta quantas vendas foram feitas entre um perídodo de datas.
+              into vn_qtdevenda
+              from venda       ve
+                 , tit_rec     tr
+             where ve.venda_id  = tr.venda_id
+               and ve.sit       = 1 --concluído
+               and tr.sit       = 2 -- título pago
+               and ve.dt_venda between en_dt_inic and en_dt_fim;
+               
+              
+             select sum(vtr.vlr) vlr_visttitrec
+                  , sum(ptr.vlr_pg) vlrttl_parctitrec
+               into vn_vlrpg_visttitrec
+                  , vn_vlrpgttl_parctitrec              
+               from venda         ve
+                  , tit_rec       tr
+                  , vist_tit_rec  vtr
+                  , parc_tit_rec  ptr
+              where ve.venda_id  = tr.venda_id
+                and tr.titrec_id = vtr.titrec_id (+)
+                and tr.titrec_id = ptr.titrec_id (+)
+                and ve.sit       = 1 --concluído
+                and tr.sit       = 2 -- pago
+                and ve.dt_venda between en_dt_inic and en_dt_fim;
+               
+            vn_lucro_ttl := vn_vlrpgttl_parctitrec + vn_vlrpg_visttitrec;
+         
+         exception
+            when others then 
+               if sn_cd_erro is null then
+                  sn_cd_erro := 90000;
+               end if;
+               raise;
+         end;  
          
          if vn_qtdevenda = 0 or null then --se o select for igual a 0
             htp.p('<br>');
@@ -69,7 +75,7 @@ BEGIN
             htp.p('<div class="container border bg-light p-3">');
                htp.p('<div class="row text-center">');
                   htp.p('<div class="col"> <h3> <strong> Qtde de vendas neste período           </strong> </h3> </div>');
-                  htp.p('<div class="col"> <h3> <strong> Qtde de lucro nas vendas deste período </strong> </h3> </div>');
+                  htp.p('<div class="col"> <h3> <strong> Qtde de lucro (Títulos pagos) </strong> </h3> </div>');
                htp.p('</div>');
                htp.p('<div class="row border text-center">');
                   htp.p('<div class="col"><span class="cor-texto1"><strong> <h3> '||vn_qtdevenda||' </h3> </strong></span></div>');
@@ -79,72 +85,69 @@ BEGIN
             
          end if;     
       else ---se a consulta for pelo cliente.
+         begin   
+            select count(ve.venda_id)      qtde_venda 
+              into vn_qtdevenda                  
+              from venda       ve
+                 , tit_rec     tr
+                 , clie        cl              
+             where ve.venda_id  = tr.venda_id
+               and ve.clie_id   = en_clie_id
+               and ve.clie_id   = cl.clie_id
+               and ve.sit       = 1 --concluído
+               and tr.sit       = 2 --pago
+               and ve.dt_venda between en_dt_inic and en_dt_fim;
+               
+            select sum(vtr.vlr)         vlr_visttitrec
+                 , sum(ptr.vlr_pg)      vlrttl_parctitrec
+                 , pe.nome              nome_clie
+              into vn_vlrpg_visttitrec
+                 , vn_vlrpgttl_parctitrec
+                 , vv_nome_clie              
+              from venda         ve
+                  , clie          cl
+                 , pessoa        pe
+                 , tit_rec       tr
+                 , vist_tit_rec  vtr
+                 , parc_tit_rec  ptr
+              where ve.clie_id   = cl.clie_id
+               and ve.clie_id   = en_clie_id
+               and cl.pessoa_id = pe.pessoa_id
+               and ve.venda_id  = tr.venda_id
+               and tr.titrec_id = vtr.titrec_id (+)
+               and tr.titrec_id = ptr.titrec_id (+)
+               and ve.sit       = 1 --concluído
+               and tr.sit       = 2 -- pago
+               and ve.dt_venda between en_dt_inic and en_dt_fim
+               group by pe.nome;
+              
+            vn_lucro_ttl := vn_vlrpgttl_parctitrec + vn_vlrpg_visttitrec;
          
-         select count(ve.venda_id)      qtde_venda 
-           into vn_qtdevenda                  
-           from venda       ve
-              , item_venda  iv
-              , clie        cl
-              , pessoa      pe 
-              , tit_rec     tr
-          where ve.dt_venda between en_dt_inic and en_dt_fim
-            and ve.venda_id  = iv.venda_id
-            and ve.clie_id   = en_clie_id
-            and ve.clie_id   = cl.clie_id
-            and ve.sit       = 1 --concluído
-            and ve.venda_id  = tr.venda_id
-            and tr.sit       = 2 --pago
-            and cl.pessoa_id = pe.pessoa_id;
-            
-         select sum(vtr.vlr)         vlr_visttitrec
-              , sum(ptr.vlr_pg)      vlrttl_parctitrec
-              , pe.nome              nome_clie
-           into vn_vlrpg_visttitrec
-              , vn_vlrpgttl_parctitrec
-              , vv_nome_clie              
-           from venda         ve
-              , clie          cl
-              , pessoa        pe
-              , tit_rec       tr
-              , vist_tit_rec  vtr
-              , parc_tit_rec  ptr
-          where ve.clie_id   = cl.clie_id
-            and ve.clie_id   = en_clie_id
-            and cl.pessoa_id = pe.pessoa_id
-            and ve.venda_id  = tr.venda_id
-            and tr.titrec_id = vtr.titrec_id (+)
-            and tr.titrec_id = ptr.titrec_id (+)
-            and ve.sit       = 1 --concluído
-            and tr.sit       = 2 -- pago
-            and ve.dt_venda between en_dt_inic and en_dt_fim
-            group by pe.nome;
-            
-          vn_lucro_ttl := vn_vlrpgttl_parctitrec + vn_vlrpg_visttitrec;
+         exception
+            when others then
+               if sn_cd_erro is null then
+                  sn_cd_erro := 90100;
+               end if;
+               raise;
+         end;
              
-          htp.p('<br>');
-          htp.p('<div class="container border bg-light p-3">');
-             htp.p('<div class="row text-center">');
-                htp.p('<div class="col"> <h3> <strong> Qtde de vendas neste período    </strong> </h3> </div>');
-                htp.p('<div class="col"> <h3> <strong> Qtde de lucro (Título pagos)    </strong> </h3> </div>');
-                htp.p('<div class="col"> <h3> <strong> Cliente                         </strong> </h3> </div>');
+         htp.p('<br>');
+         htp.p('<div class="container border bg-light p-3">');
+            htp.p('<div class="row text-center">');
+               htp.p('<div class="col"> <h3> <strong> Qtde de vendas neste período    </strong> </h3> </div>');
+               htp.p('<div class="col"> <h3> <strong> Qtde de lucro (Título pagos)    </strong> </h3> </div>');
+               htp.p('<div class="col"> <h3> <strong> Cliente                         </strong> </h3> </div>');
+            htp.p('</div>');
+            htp.p('<div class="row border text-center">');
+               htp.p('<div class="col"><span class="cor-texto1"><strong> <h3> '||vn_qtdevenda||' </h3> </strong></span></div>');
+               htp.p('<div class="col"><span class="cor-texto1"><strong> <h3> '||to_char(vn_lucro_ttl, 'fml999G999G990D00')||' </h3> </strong></span></div>');
+               htp.p('<div class="col"><span class="cor-texto1"><strong> <h3> '||UPPER(vv_nome_clie)||' </h3> </strong></span></div>');
              htp.p('</div>');
-             htp.p('<div class="row border text-center">');
-                htp.p('<div class="col"><span class="cor-texto1"><strong> <h3> '||vn_qtdevenda||' </h3> </strong></span></div>');
-                htp.p('<div class="col"><span class="cor-texto1"><strong> <h3> '||to_char(vn_lucro_ttl, 'fml999G999G990D00')||' </h3> </strong></span></div>');
-                htp.p('<div class="col"><span class="cor-texto1"><strong> <h3> '||UPPER(vv_nome_clie)||' </h3> </strong></span></div>');
-             htp.p('</div>');
-          htp.p('</div>');               
+         htp.p('</div>');               
       end if;
-   end if;   
-EXCEPTION 
-   when no_data_found then
-      sv_processo := 'PK_CONTAVENDA.PKB_HTML_ANALVENDA';
-      sv_sistema  := 'CA-FRUTAS';
-      sv_msg_erro := 'Dados não encontrados.';
-      if sn_cd_erro is null then 
-         sn_cd_erro := 29999;
-      end if; 
+   end if;
       
+EXCEPTION
    when others then 
       sv_processo := 'PK_CONTAVENDA.PKB_HTML_ANALVENDA';
       sv_sistema  := 'CA-FRUTAS';

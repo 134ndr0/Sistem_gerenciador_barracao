@@ -63,7 +63,7 @@ BEGIN
          htp.p('<br>');
          htp.p('<div class="container border bg-light p-3">');
             htp.p('<div class="row">');
-               htp.p('<div class="col"> Selecione o período de datas desejado, para consulta.</div>');
+               htp.p('<div class="col"> Selecione um período de datas desejado, para consulta.</div>');
             htp.p('</div>');
          htp.p('</div>');
          
@@ -81,7 +81,7 @@ BEGIN
             htp.p('<div class="container border bg-light p-3">');
                htp.p('<div class="row text-center">');
                   htp.p('<div class="col"> <h3> <strong> Quantidade de compras neste período. </strong> </h3> </div>');
-                  htp.p('<div class="col"> <h3> <strong> Quantidade de gastos com compras neste período.  </strong> </h3> </div>');
+                  htp.p('<div class="col"> <h3> <strong> Gastos com compras (Títulos Pagos).  </strong> </h3> </div>');
                htp.p('</div>');
                htp.p('<div class="row border text-center">');
                   htp.p('<div class="col"><span class="cor-texto2"><strong> <h3> '||vn_qtdecompras||' </h3> </strong></span></div>');
