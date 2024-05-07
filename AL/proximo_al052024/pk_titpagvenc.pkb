@@ -11,7 +11,7 @@ procedure pkb_html_titpagvenc ( sv_sistema   out nocopy varchar2
      vn_qtdedias       number;
      vn_contadias      number;
      vd_dtvenc         date;
-     dt_atual          date;
+  --   dt_atual          date;
      vd_dtaviso        date;
      
 /*     
@@ -77,13 +77,13 @@ BEGIN
             htp.p('<div style="font-size: 16px" class="card-body">');
                htp.p('<hr>');        
                htp.p('<div class="row">');
-                  htp.p('<div class="col l-direta"> <strong> CÓDIGO               </strong>   </div>');
-                  htp.p('<div class="col">          <strong> PRODUTOR               </strong>   </div>');
-                  htp.p('<div class="col">          <strong> VENCIMENTO           </strong>   </div>');
-                  htp.p('<div class="col l-direta"> <strong> VALOR                </strong>   </div>');
-                  htp.p('<div class="col ">        <strong> SITUAÇÃO             </strong>   </div>');
+                  htp.p('<div class="col-3"> <strong> ID                   </strong>   </div>');
+                --  htp.p('<div class="col">          <strong> Produtor             </strong>   </div>');
+                  htp.p('<div class="col">          <strong> Vencimento           </strong>   </div>');
+                  htp.p('<div class="col"> <strong> Valor                </strong>   </div>');
+                  htp.p('<div class="col">        <strong>  Situação             </strong>   </div>');
                htp.p('</div>');   
-               
+               htp.p('<hr>');
                   
             for reg1 in(select pt.dt_venc 
                              , pe.nome        
@@ -111,10 +111,10 @@ BEGIN
                  vn_totalrec := vn_totalrec + reg1.vlr;
                
                  htp.p('<div style="font-size: 14px" class="row">');
-                    htp.p('<div class="col l-direta"> <strong> '||reg1.titpag_id                           ||' </strong>  </div>');
-                    htp.p('<div class="col">          <strong> '||reg1.nome                                ||' </strong>  </div>');
+                    htp.p('<div class="col-3"> <strong> '||reg1.titpag_id                           ||' </strong>  </div>');
+                 --   htp.p('<div class="col">          <strong> '||reg1.nome                                ||' </strong>  </div>');
                     htp.p('<div class="col">          <strong> '||to_char(reg1.dt_venc, 'DD/MM/YYYY')      ||' </strong>  </div>');
-                    htp.p('<div class="col l-direta"> <strong> '||to_char(reg1.vlr, 'fml999G999G990D00')   ||' </strong>  </div>');
+                    htp.p('<div class="col"> <strong> '||to_char(reg1.vlr, 'fml999G999G990D00')   ||' </strong>  </div>');
                     htp.p('<div class="col">          <strong> '||reg1.sit_titpag                          ||' </strong>  </div>');
                  htp.p('</div>');
                  
@@ -197,8 +197,6 @@ BEGIN
               dbms_output.put_line(vd_dtaviso||' / data para o aviso');
 
               if vd_dtaviso is not null then 
-               
-                 dbms_output.put_line(vd_dtaviso||' / data para o aviso');
                  htp.p('<div class="container p-3 my-3 border" <span style="font-size: 18px;">');
                     htp.p('<div class="card bg-warning text-black">');
                     htp.p('<br>');
@@ -208,15 +206,15 @@ BEGIN
                     htp.p('<br>');  
                     htp.p('<hr>');
                        htp.p('<div class="row" align="center";>');
-                          htp.p('<div class="col "> <strong>  Título                               </strong> </div>');
-                          htp.p('<div class="col "> <strong>  Produtor                                </strong> </div>');
+                          htp.p('<div class="col "> <strong>  Id                               </strong> </div>');
+                      --    htp.p('<div class="col "> <strong>  Produtor                                </strong> </div>');
                           htp.p('<div class="col "> <strong>  Data Vencimento                         </strong> </div>');
                           htp.p('<div class="col "> <strong>  Valor                                   </strong> </div>');
                        htp.p('</div>');
                     htp.p('<hr>');
                        htp.p('<div class="row"  align="center";>');
                           htp.p('<div class="col"> ' ||reg2.titpag_id                         ||'</div>');
-                          htp.p('<div class="col"> ' ||reg2.nome                              ||'</div>');
+                        --  htp.p('<div class="col"> ' ||reg2.nome                              ||'</div>');
                           htp.p('<div class="col"> ' ||reg2.dt_venc                            ||'</div>');
                           htp.p('<div class="col"> ' ||to_char(reg2.vlr, 'fml999G999G990D00') ||'</div>');
                        htp.p('</div>');   
