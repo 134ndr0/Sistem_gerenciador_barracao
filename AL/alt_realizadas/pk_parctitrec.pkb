@@ -39,6 +39,7 @@ BEGIN
     where tr.venda_id = ve.venda_id
       and ve.venda_id = iv.venda_id
       and tr.venda_id = en_titvenda_id
+      and tr.sit     != 4 --Diferente de cancelado.
       group by ve.pri_parc, ve.period_parc, ve.qtde_parc, ve.tp_rec;
       
     
@@ -167,6 +168,7 @@ BEGIN
                   and tr.titrec_id     = en_titrec_id
                   and tr.venda_id      = ve.venda_id
                   and tr.venda_id      = en_venda_id
+                  and tr.tirec_id     != 4 -- diferente de cancelado
                   group by ve.qtde_parc)
    loop
       begin          
@@ -210,6 +212,7 @@ BEGIN
                      and pt.titrec_id  =   en_titrec_id
                      and tr.venda_id   =   en_venda_id
                      and pt.dt_venc   <=   vd_dtatual
+                     and tr.sit       !=   4 --diferente de cancelado.
                      and pt.vlr_pg     is  null)
          
       loop
