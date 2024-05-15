@@ -455,7 +455,51 @@ EXCEPTION
 
 END pkb_html_analfretes;
 
+procedure pkb_canc( en_fretes_id  in         fretes.fretes_id%type
+                  , sv_sistema    out nocopy varchar2
+                  , sv_processo   out nocopy varchar2
+                  , sv_msg_erro   out nocopy varchar2
+                  , sn_cd_erro    out nocopy number
+                  ) is
 
+   vn_titrec_id tit_rec.titrec_id%type;
+                  
+BEGIN
+   
+   update fretes fr 
+      set fr.sit = 2 -- cancela frete
+    where fr.fretes_id = en_fretes_id;
+    
+   begin
+      select tr.titrec_id
+        into vn_titrec_id
+        from tit_rec tr
+       where tr.fretes_id = en_fretes_id;
+       
+       update tit_rec tr 
+          set tr.sit = 4 -- Cancela título a receber.
+        where tr.titrec_id = vn_titrec_id;
+         
+   exception
+      when no_data_found then
+         null;
+      when others then
+         if sn_cd_erro is null then
+            sn_cd_erro := 90100;
+         end if;
+         raise;    
+   end; 
+
+EXCEPTION
+   when others then
+      sv_sistema    := 'CAFRUTAS';
+      sv_processo   := 'PK_FRETE.PKB_CANC';
+      sv_msg_erro   := sqlerrm;
+      if sn_cd_erro is null then 
+         sn_cd_erro := 99999;
+      end if;
+      
+END pkb_canc;
 
 END pk_frete;
 /

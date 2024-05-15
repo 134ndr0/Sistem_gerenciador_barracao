@@ -79,10 +79,6 @@ procedure pkb_incfrete ( en_fretes_id fretes.fretes_id%type
    
                           
 BEGIN
-
-
-   vd_data_atual := to_date(sysdate, 'DD-MM-YYYY');
-   
    if en_fretes_id is not null then
          
       select sum(it.vlr * it.qtde) valor_total
@@ -95,7 +91,7 @@ BEGIN
       
      begin 
         insert into tit_rec (fretes_id, vlr_ttl, dt_incl, sit) 
-                      values (en_fretes_id, vn_vlrttl, vd_data_atual, 0);
+                      values (en_fretes_id, vn_vlrttl, sysdate, 0);
          
         update fretes fr set fr.sit = 1 where fr.fretes_id = en_fretes_id;
         

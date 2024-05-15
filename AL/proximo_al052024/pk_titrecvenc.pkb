@@ -98,7 +98,7 @@ BEGIN
                              , pessoa         pe 
                          where pt.dt_venc <= sysdate
                            and to_char(pt.dt_venc, 'YYYY') =  to_char(sysdate, 'YYYY')
-                           and tr.sit                     !=  2  --diferente de pago
+                           and tr.sit                 not in (2, 4)  --diferente de pago e cancelado
                            and pt.vlr_pg                      is null
                            and pt.titrec_id                =  tr.titrec_id
                            and tr.venda_id                 =  ve.venda_id
@@ -184,7 +184,7 @@ BEGIN
                        and ve.clie_id   = cl.clie_id
                        and cl.pessoa_id = pe.pessoa_id
                        and pt.vlr_pg is null
-                       and tr.sit      != 2
+                       and tr.sit                 not in (2, 4)  --diferente de pago e cancelado
                        and to_char(sysdate, 'DD')      + vn_qtdedias = to_char(pt.dt_venc, 'DD')
                        and to_char(sysdate, 'MM')      = to_char(pt.dt_venc, 'MM')
                        and to_char(pt.dt_venc, 'YYYY') = to_char(sysdate, 'YYYY'))
@@ -194,11 +194,7 @@ BEGIN
                dbms_output.put_line('teste3');
                vd_dtvenc       := to_date(reg2.dt_venc, 'DD/MM/YYYY');  
                vd_dtaviso      := vd_dtvenc - vn_qtdedias;  
-              
-               dbms_output.put_line(vd_dtvenc||' / data venc');
-               dbms_output.put_line(vd_dtaviso||' / data para o aviso');
-           --   dbms_output.put_line(vn_subdt||' / Vn_subdt');
-              
+             
                if vd_dtaviso is not null then  
 
                   htp.p('<div class="container p-3 my-3 border" <span style="font-size: 18px;">');
@@ -231,9 +227,7 @@ BEGIN
             end;
          end loop;
    end if;
-                    
-  
-   
+                   
 EXCEPTION
    
    when no_data_found then
