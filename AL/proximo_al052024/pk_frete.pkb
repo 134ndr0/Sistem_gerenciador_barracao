@@ -410,41 +410,38 @@ BEGIN
             and fr.dt_incl between en_dt_inic and en_dt_fim
             group by pe.nome; --título pago
             
-      exception
-         when others then
-            if sn_cd_erro is null then
-               sn_cd_erro := 90100;
-            end if;
-            raise;
-      end; 
-         if vn_qtdefretes is null then
+         htp.p('<br>');
+         htp.p('<div class="container border bg-light p-3">');
+            htp.p('<div class="row text-center">');
+               htp.p('<div class="col"> <h3> <strong> Quantidade de fretes neste período  </strong> </h3> </div>');
+               htp.p('<div class="col"> <h3> <strong> Lucro (Títulos pagos)               </strong> </h3> </div>');
+               htp.p('<div class="col"> <h3> <strong> Cliente                             </strong> </h3> </div>');
+            htp.p('</div>');
+            htp.p('<div class="row border text-center">');
+               htp.p('<div class="col"><span class="cor-texto1"><strong> <h3> '||vn_qtdefretes||' </h3> </strong></span></div>');
+               htp.p('<div class="col"><span class="cor-texto1"><strong> <h3> '||to_char(vn_vlr_vist_tit_rec, 'fml999G999G990D00')||' </h3> </strong></span></div>');
+               htp.p('<div class="col"><span class="cor-texto1"><strong> <h3> '||UPPER(vv_nome_clie)||' </h3> </strong></span></div>');
+            htp.p('</div>');
+         htp.p('</div>');          
             
+      exception
+         when no_data_found then 
             htp.p('<br>');
             htp.p('<div class="container border bg-light p-3">');
                htp.p('<div class="row">');
                   htp.p('<div class="col"> Nenhum frete realizado para este cliente, neste período!</div>');
                htp.p('</div>');
             htp.p('</div>');
-         
-         
-         else   
-       
-            htp.p('<br>');
-            htp.p('<div class="container border bg-light p-3">');
-               htp.p('<div class="row text-center">');
-                  htp.p('<div class="col"> <h3> <strong> Quantidade de fretes neste período  </strong> </h3> </div>');
-                  htp.p('<div class="col"> <h3> <strong> Lucro (Títulos pagos)               </strong> </h3> </div>');
-                  htp.p('<div class="col"> <h3> <strong> Cliente                             </strong> </h3> </div>');
-               htp.p('</div>');
-               htp.p('<div class="row border text-center">');
-                  htp.p('<div class="col"><span class="cor-texto1"><strong> <h3> '||vn_qtdefretes||' </h3> </strong></span></div>');
-                  htp.p('<div class="col"><span class="cor-texto1"><strong> <h3> '||to_char(vn_vlr_vist_tit_rec, 'fml999G999G990D00')||' </h3> </strong></span></div>');
-                  htp.p('<div class="col"><span class="cor-texto1"><strong> <h3> '||UPPER(vv_nome_clie)||' </h3> </strong></span></div>');
-               htp.p('</div>');
-            htp.p('</div>');
-         end if;           
+
+         when others then
+            if sn_cd_erro is null then
+               sn_cd_erro := 90100;
+            end if;
+            raise;
+      end; 
    end if;   
 EXCEPTION 
+
    when others then 
       sv_processo := 'PK_FRETE.PKB_HTML_ANALFRETES';
       sv_sistema  := 'CA-FRUTAS';
@@ -506,6 +503,7 @@ BEGIN
                 
             exception
                when others then
+                  rollback;
                   if sn_cd_erro is null then
                      sn_cd_erro := 90200;
                   end if;

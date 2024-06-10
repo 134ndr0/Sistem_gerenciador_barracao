@@ -27,7 +27,10 @@ BEGIN
    select count(*)
      into vn_contalinha
      from parc_tit_pag  pt 
-    where pt.dt_venc  <= sysdate
+        , tit_pag       tp
+    where pt.titpag_id = tp.titpag_id
+      and tp.sit       not in (2,4) --pago/cancelado
+      and pt.dt_venc  <= sysdate
       and to_char(pt.dt_venc, 'YYYY') = to_char(sysdate, 'YYYY')
       and pt.vlr_pag is null;
    
@@ -43,9 +46,12 @@ BEGIN
    select count(*) 
      into vn_contadias
      from parc_tit_pag pt
-    where to_char(sysdate, 'DD')  + vn_qtdedias = to_char(pt.dt_venc, 'DD')
-      and to_char(sysdate, 'MM')  = to_char(pt.dt_venc, 'MM')
-      and to_char(pt.dt_venc, 'YYYY') = to_char(sysdate, 'YYYY')
+        , tit_pag      tp 
+    where pt.titpag_id   = tp.titpag_id
+      and tp.sit         not in (2,4) --pago ou cancelado 
+      and to_char(sysdate, 'DD')  + vn_qtdedias = to_char(pt.dt_venc, 'DD')
+      and to_char(sysdate, 'MM')                = to_char(pt.dt_venc, 'MM')
+      and to_char(pt.dt_venc, 'YYYY')           = to_char(sysdate, 'YYYY')
       and pt.vlr_pag is null;   
    dbms_output.put_line('vn_ccontadias: '||vn_contadias);   
       
@@ -76,12 +82,12 @@ BEGIN
             ---identificação dos itens / abre card-body   
             htp.p('<div style="font-size: 16px" class="card-body">');
                htp.p('<hr>');        
-               htp.p('<div class="row">');
-                  htp.p('<div class="col-3"> <strong> ID                   </strong>   </div>');
-                --  htp.p('<div class="col">          <strong> Produtor             </strong>   </div>');
-                  htp.p('<div class="col">          <strong> Vencimento           </strong>   </div>');
-                  htp.p('<div class="col"> <strong> Valor                </strong>   </div>');
-                  htp.p('<div class="col">        <strong>  Situação             </strong>   </div>');
+               htp.p('<div class="row p-4">');
+                  htp.p('<div class="col-3"> <strong> TÍTULO               </strong>   </div>');
+                  htp.p('<div class="col-3"> <strong> PRODUTOR             </strong>   </div>');
+                  htp.p('<div class="col-2"> <strong> VENCIMENTO           </strong>   </div>');
+                  htp.p('<div class="col-2"> <strong> VALOR                </strong>   </div>');
+                  htp.p('<div class="col-2"> <strong> SITUAÇÃO             </strong>   </div>');
                htp.p('</div>');   
                htp.p('<hr>');
                   
@@ -98,7 +104,7 @@ BEGIN
                              , pessoa         pe 
                          where pt.dt_venc <= sysdate
                            and to_char(pt.dt_venc, 'YYYY') = to_char(sysdate, 'YYYY')
-                           and tp.sit     != 2
+                           and tp.sit     not in ( 2, 4 ) --PAGO/CANCELADO
                            and pt.vlr_pag is null
                            and pt.titpag_id     =  tp.titpag_id
                            and tp.pedcompra_id  =  pc.pedcompra_id
@@ -110,12 +116,12 @@ BEGIN
               begin
                  vn_totalrec := vn_totalrec + reg1.vlr;
                
-                 htp.p('<div style="font-size: 14px" class="row">');
+                 htp.p('<div style="font-size: 14px" class="row p-4">');
                     htp.p('<div class="col-3"> <strong> '||reg1.titpag_id                           ||' </strong>  </div>');
-                 --   htp.p('<div class="col">          <strong> '||reg1.nome                                ||' </strong>  </div>');
-                    htp.p('<div class="col">          <strong> '||to_char(reg1.dt_venc, 'DD/MM/YYYY')      ||' </strong>  </div>');
-                    htp.p('<div class="col"> <strong> '||to_char(reg1.vlr, 'fml999G999G990D00')   ||' </strong>  </div>');
-                    htp.p('<div class="col">          <strong> '||reg1.sit_titpag                          ||' </strong>  </div>');
+                    htp.p('<div class="col-3"> <strong> '||substr(reg1.nome,1,21)                   ||' </strong>  </div>');
+                    htp.p('<div class="col-2"> <strong> '||to_char(reg1.dt_venc, 'DD/MM/YYYY')      ||' </strong>  </div>');
+                    htp.p('<div class="col-2"> <strong> '||to_char(reg1.vlr, 'fml999G999G990D00')   ||' </strong>  </div>');
+                    htp.p('<div class="col-2"> <strong> '||reg1.sit_titpag                          ||' </strong>  </div>');
                  htp.p('</div>');
                  
                  if reg1.dt_venc <= sysdate then --altera a o título para 'EM ATRASO'.
@@ -182,19 +188,18 @@ BEGIN
                        and pc.prod_id       = pr.prod_id
                        and pr.pessoa_id     = pe.pessoa_id
                        and pt.vlr_pag is null
-                       and tr.sit          != 2
+                       and tr.sit           not in ( 2, 4 ) --PAGO/CANCELADO
                        and to_char(sysdate, 'DD')      + vn_qtdedias = to_char(pt.dt_venc, 'DD')
                        and to_char(sysdate, 'MM')      = to_char(pt.dt_venc, 'MM')
                        and to_char(pt.dt_venc, 'YYYY') = to_char(sysdate, 'YYYY')) 
             
         loop
            begin
-              dbms_output.put_line('teste3');
               vd_dtvenc       := to_date(reg2.dt_venc, 'DD/MM/YYYY');
               vd_dtaviso      := vd_dtvenc - vn_qtdedias;  
                     
-              dbms_output.put_line(vd_dtvenc||' / data venc');
-              dbms_output.put_line(vd_dtaviso||' / data para o aviso');
+       --      dbms_output.put_line(vd_dtvenc||' / data venc');
+       --       dbms_output.put_line(vd_dtaviso||' / data para o aviso');
 
               if vd_dtaviso is not null then 
                  htp.p('<div class="container p-3 my-3 border" <span style="font-size: 18px;">');
