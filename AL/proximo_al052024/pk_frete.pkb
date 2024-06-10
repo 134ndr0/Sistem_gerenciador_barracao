@@ -410,41 +410,38 @@ BEGIN
             and fr.dt_incl between en_dt_inic and en_dt_fim
             group by pe.nome; --título pago
             
-      exception
-         when others then
-            if sn_cd_erro is null then
-               sn_cd_erro := 90100;
-            end if;
-            raise;
-      end; 
-         if vn_qtdefretes is null then
+         htp.p('<br>');
+         htp.p('<div class="container border bg-light p-3">');
+            htp.p('<div class="row text-center">');
+               htp.p('<div class="col"> <h3> <strong> Quantidade de fretes neste período  </strong> </h3> </div>');
+               htp.p('<div class="col"> <h3> <strong> Lucro (Títulos pagos)               </strong> </h3> </div>');
+               htp.p('<div class="col"> <h3> <strong> Cliente                             </strong> </h3> </div>');
+            htp.p('</div>');
+            htp.p('<div class="row border text-center">');
+               htp.p('<div class="col"><span class="cor-texto1"><strong> <h3> '||vn_qtdefretes||' </h3> </strong></span></div>');
+               htp.p('<div class="col"><span class="cor-texto1"><strong> <h3> '||to_char(vn_vlr_vist_tit_rec, 'fml999G999G990D00')||' </h3> </strong></span></div>');
+               htp.p('<div class="col"><span class="cor-texto1"><strong> <h3> '||UPPER(vv_nome_clie)||' </h3> </strong></span></div>');
+            htp.p('</div>');
+         htp.p('</div>');          
             
+      exception
+         when no_data_found then 
             htp.p('<br>');
             htp.p('<div class="container border bg-light p-3">');
                htp.p('<div class="row">');
                   htp.p('<div class="col"> Nenhum frete realizado para este cliente, neste período!</div>');
                htp.p('</div>');
             htp.p('</div>');
-         
-         
-         else   
-       
-            htp.p('<br>');
-            htp.p('<div class="container border bg-light p-3">');
-               htp.p('<div class="row text-center">');
-                  htp.p('<div class="col"> <h3> <strong> Quantidade de fretes neste período  </strong> </h3> </div>');
-                  htp.p('<div class="col"> <h3> <strong> Lucro (Títulos pagos)               </strong> </h3> </div>');
-                  htp.p('<div class="col"> <h3> <strong> Cliente                             </strong> </h3> </div>');
-               htp.p('</div>');
-               htp.p('<div class="row border text-center">');
-                  htp.p('<div class="col"><span class="cor-texto1"><strong> <h3> '||vn_qtdefretes||' </h3> </strong></span></div>');
-                  htp.p('<div class="col"><span class="cor-texto1"><strong> <h3> '||to_char(vn_vlr_vist_tit_rec, 'fml999G999G990D00')||' </h3> </strong></span></div>');
-                  htp.p('<div class="col"><span class="cor-texto1"><strong> <h3> '||UPPER(vv_nome_clie)||' </h3> </strong></span></div>');
-               htp.p('</div>');
-            htp.p('</div>');
-         end if;           
+
+         when others then
+            if sn_cd_erro is null then
+               sn_cd_erro := 90100;
+            end if;
+            raise;
+      end; 
    end if;   
 EXCEPTION 
+
    when others then 
       sv_processo := 'PK_FRETE.PKB_HTML_ANALFRETES';
       sv_sistema  := 'CA-FRUTAS';
@@ -462,35 +459,78 @@ procedure pkb_canc( en_fretes_id  in         fretes.fretes_id%type
                   , sn_cd_erro    out nocopy number
                   ) is
 
-   vn_titrec_id tit_rec.titrec_id%type;
+   ve_erro_local  exception;
                   
 BEGIN
-   
-   update fretes fr 
-      set fr.sit = 2 -- cancela frete
-    where fr.fretes_id = en_fretes_id;
-    
-   begin
-      select tr.titrec_id
-        into vn_titrec_id
-        from tit_rec tr
-       where tr.fretes_id = en_fretes_id;
-       
-       update tit_rec tr 
-          set tr.sit = 4 -- Cancela título a receber.
-        where tr.titrec_id = vn_titrec_id;
+   for reg in (select tr.titrec_id
+                    , ptr.parctitrec_id
+                    , vtr.visttitrec_id
+                 from tit_rec       tr
+                    , parc_tit_rec  ptr 
+                    , vist_tit_rec  vtr
+                where tr.fretes_id = en_fretes_id
+                  and tr.titrec_id = ptr.titrec_id (+)
+                  and tr.titrec_id = vtr.titrec_id (+)
+                  and ptr.vlr_pg is null)
+             
+   loop
+      begin
+         if reg.visttitrec_id is not null then
          
-   exception
-      when no_data_found then
-         null;
-      when others then
-         if sn_cd_erro is null then
-            sn_cd_erro := 90100;
+            if sn_cd_erro is null then
+               sn_cd_erro  := 1;
+               sv_msg_erro := 'Erro ao excluir frete. Este frete contém um título que já está pago ou pago parcial. Título Nº'||reg.titrec_id||'. Verifique!';
+            end if;
+            raise ve_erro_local;
+         
+         elsif reg.parctitrec_id is not null then
+         
+            if sn_cd_erro is null then
+               sn_cd_erro  := 2;
+               sv_msg_erro := 'Erro ao excluir frete. Este frete contém um título que já está pago ou pago parcial. Título Nº'||reg.titrec_id||'. Verifique!';
+            end if;
+            raise ve_erro_local;
+                
+         else
+            begin
+               update fretes fr 
+                  set fr.sit = 2 -- cancela frete
+                where fr.fretes_id = en_fretes_id;
+                
+               update tit_rec tr 
+                  set tr.sit = 4 -- Cancela título a receber.
+                where tr.titrec_id = reg.titrec_id;
+                
+            exception
+               when others then
+                  rollback;
+                  if sn_cd_erro is null then
+                     sn_cd_erro := 90200;
+                  end if;
+                  raise;
+            end;
          end if;
-         raise;    
-   end; 
+         
+         
+      exception
+         when others then
+            if sn_cd_erro is null then
+               sn_cd_erro := 90000;
+            end if;
+            raise;
+      end;
+   end loop; 
 
 EXCEPTION
+   when ve_erro_local then
+      sv_sistema    := 'CAFRUTAS';
+      sv_processo   := 'PK_FRETE.PKB_CANC';
+      if sv_msg_erro is null then
+         sv_msg_erro   := sqlerrm;
+      end if;
+      if sn_cd_erro is null then 
+         sn_cd_erro := 20000;
+      end if;
    when others then
       sv_sistema    := 'CAFRUTAS';
       sv_processo   := 'PK_FRETE.PKB_CANC';

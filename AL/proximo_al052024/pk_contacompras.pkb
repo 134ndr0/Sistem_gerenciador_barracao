@@ -134,13 +134,40 @@ BEGIN
             and tp.sit           = 2 -- título pago
             and pc.dt_compra between en_dt_inic and en_dt_fim
             group by pe.nome;
+         
+         if vn_vlr_pg_vist is null and vn_vlr_pg_parc is not null then
+            vn_vlr_ttl := vn_vlr_pg_parc;
+         
+         elsif vn_vlr_pg_vist is not null and vn_vlr_pg_parc is null then
+            vn_vlr_ttl := vn_vlr_pg_vist;
+         
+         else
+            vn_vlr_ttl := vn_vlr_pg_vist + vn_vlr_pg_parc;
+            
+         end if; 
+                       
+         htp.p('<br>');
+         htp.p('<div class="container border bg-light p-3">');
+            htp.p('<div class="row text-center">');
+               htp.p('<div class="col"> <h3> <strong> Quantidade de compras neste período. </strong> </h3> </div>');
+               htp.p('<div class="col"> <h3> <strong> Quantidade de gastos nas compras deste período.  </strong> </h3> </div>');
+               htp.p('<div class="col"> <h3> <strong> Produtor  </strong> </h3> </div>');
+            htp.p('</div>');
+            htp.p('<div class="row border text-center">');
+               htp.p('<div class="col"><span class="cor-texto2"><strong> <h3> '||vn_qtdecompras||' </h3> </strong></span></div>');
+               htp.p('<div class="col"><span class="cor-texto2"><strong> <h3> '||to_char(vn_vlr_ttl, 'fml999G999G990D00')||' </h3> </strong></span></div>');
+               htp.p('<div class="col"><span class="cor-texto2"><strong> <h3> '||UPPER(vv_nome_prod)||' </h3> </strong></span></div>');
+            htp.p('</div>');
+         htp.p('</div>');   
      
       exception
          when no_data_found then
-            if sn_cd_erro is null then
-               sn_cd_erro := 2;
-            end if;
-            raise;
+            htp.p('<br>');
+            htp.p('<div class="container border bg-light p-3">');
+               htp.p('<div class="row">');
+                  htp.p('<div class="col"> Nenhuma compra realizada com este produtor, neste periodo!</div>');
+               htp.p('</div>');
+            htp.p('</div>');   
             
          when others then
             if sn_cd_erro is null then
@@ -149,32 +176,6 @@ BEGIN
             raise;
            
       end;
-        
-      if vn_qtdecompras = 0 or null then 
-         htp.p('<br>');
-         htp.p('<div class="container border bg-light p-3">');
-            htp.p('<div class="row">');
-               htp.p('<div class="col"> Nenhuma compra realizada com este produtor, neste periodo!</div>');
-            htp.p('</div>');
-         htp.p('</div>');   
-      else
-        vn_vlr_ttl := vn_vlr_pg_parc + vn_vlr_pg_vist;
-                       
-        htp.p('<br>');
-        htp.p('<div class="container border bg-light p-3">');
-           htp.p('<div class="row text-center">');
-              htp.p('<div class="col"> <h3> <strong> Quantidade de compras neste período. </strong> </h3> </div>');
-              htp.p('<div class="col"> <h3> <strong> Quantidade de gastos nas compras deste período.  </strong> </h3> </div>');
-              htp.p('<div class="col"> <h3> <strong> Produtor  </strong> </h3> </div>');
-           htp.p('</div>');
-           htp.p('<div class="row border text-center">');
-              htp.p('<div class="col"><span class="cor-texto2"><strong> <h3> '||vn_qtdecompras||' </h3> </strong></span></div>');
-              htp.p('<div class="col"><span class="cor-texto2"><strong> <h3> '||to_char(vn_vlr_ttl, 'fml999G999G990D00')||' </h3> </strong></span></div>');
-              htp.p('<div class="col"><span class="cor-texto2"><strong> <h3> '||UPPER(vv_nome_prod)||' </h3> </strong></span></div>');
-           htp.p('</div>');
-        htp.p('</div>');
-      
-      end if;                  
    end if;
       
 EXCEPTION 

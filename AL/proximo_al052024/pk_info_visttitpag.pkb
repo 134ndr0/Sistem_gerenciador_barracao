@@ -57,8 +57,8 @@ BEGIN
             htp.p('<br>');
            --INFO DATAS
             htp.p('<div class="row text-body">');
-               htp.p('<div class="col"> <strong> <span style="font-size: 18px;"> DATA DA COMPRA:    ' ||to_date(reg.dt_compra,'DD/MM/YYYY')   ||' </span> </strong> </div>');
-               htp.p('<div class="col"> <strong> <span style="font-size: 18px;"> DATA DO PAGAMENTO: ' ||to_date(reg.dt_pg,  'DD/MM/YYYY')   ||' </span> </strong> </div>');
+               htp.p('<div class="col">  <span style="font-size: 18px;"> <strong> DATA DA COMPRA:    </strong>' ||to_date(reg.dt_compra,'DD/MM/YYYY')   ||' </span> </div>');
+               htp.p('<div class="col">  <span style="font-size: 18px;"> <strong> DATA DO PAGAMENTO: </strong>' ||to_date(reg.dt_pg,  'DD/MM/YYYY')     ||' </span> </div>');
             htp.p('</div>');
             htp.p('<br>');
             htp.p('<hr></hr>'); 
@@ -72,16 +72,16 @@ BEGIN
            htp.p('<hr></hr>'); 
            --INFO PAGAMENTO
            htp.p('<div class="row text-body">');
-              htp.p('<div class="col-2"> <strong> <span style="font-size: 12px;"> PAGAMENTO:        </span> </strong> </div>');
-              htp.p('<div class="col-4"> <strong> <span style="font-size: 12px;"> VALOR DO TÍTULO:  </span> </strong> </div>');
-              htp.p('<div class="col-6"> <strong> <span style="font-size: 12px;"> VALOR PAGO:       </span> </strong> </div>');
-              htp.p('<div class="col-8"> <strong> <span style="font-size: 12px;"> OBS:              </span> </strong> </div>');  
+              htp.p('<div class="col"> <strong> <span style="font-size: 18px;"> PAGAMENTO:        </span> </strong> </div>');
+              htp.p('<div class="col"> <strong> <span style="font-size: 18px;"> VALOR DO TÍTULO:  </span> </strong> </div>');
+              htp.p('<div class="col"> <strong> <span style="font-size: 18px;"> VALOR PAGO:       </span> </strong> </div>');
+              htp.p('<div class="col"> <strong> <span style="font-size: 18px;"> OBS:              </span> </strong> </div>');  
            htp.p('</div>');
            htp.p('<div class="row">');
-              htp.p('<div class="col-2">  <span style="font-size: 12px;"> '|| reg.tipo_pg                               ||' </span> </div>');
-              htp.p('<div class="col-4">  <span style="font-size: 12px;"> '|| to_char(reg.vlr_ttl, 'fml999G999G990D00') ||' </span> </div>');
-              htp.p('<div class="col-6">  <span style="font-size: 12px;"> '|| to_char(reg.vlr_pg,  'fml999G999G990D00') ||' </span> </div>');
-              htp.p('<div class="col-8">  <span style="font-size: 12px;"> '|| reg.obs                                   ||' </span> </div>');
+              htp.p('<div class="col">  <span style="font-size: 18px;"> '|| reg.tipo_pg                               ||' </span> </div>');
+              htp.p('<div class="col">  <span style="font-size: 18px;"> '|| to_char(reg.vlr_ttl, 'fml999G999G990D00') ||' </span> </div>');
+              htp.p('<div class="col">  <span style="font-size: 18px;"> '|| to_char(reg.vlr_pg,  'fml999G999G990D00') ||' </span> </div>');
+              htp.p('<div class="col">  <span style="font-size: 18px;"> '|| reg.obs                                   ||' </span> </div>');
            htp.p('</div>');
            htp.p('<br></br>');
            htp.p('<br>');
@@ -121,8 +121,8 @@ BEGIN
            htp.p('<br>');
            --INFO DATAS
            htp.p('<div class="row text-body">');
-              htp.p('<div class="col"> <strong> <span style="font-size: 18px;"> DATA DA COMPRA:    ' ||to_date(reg.dt_compra,'DD/MM/YYYY')   ||' </span> </strong> </div>');
-              htp.p('<div class="col"> <strong> <span style="font-size: 18px;"> DATA DO PAGAMENTO:   ' ||to_date(reg.dt_pg,  'DD/MM/YYYY')   ||' </span> </strong> </div>');
+              htp.p('<div class="col">  <span style="font-size: 18px;"> <strong> DATA DA COMPRA:      </strong>' ||to_date(reg.dt_compra,'DD/MM/YYYY')   ||' </span> </div>');
+              htp.p('<div class="col">  <span style="font-size: 18px;"> <strong> DATA DO PAGAMENTO:   </strong>' ||to_date(reg.dt_pg,  'DD/MM/YYYY')     ||' </span>  </div>');
            htp.p('</div>');
            htp.p('<br>');
            htp.p('<hr></hr>'); 

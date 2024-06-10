@@ -49,7 +49,8 @@ BEGIN
       and to_char(sysdate, 'MM')                = to_char(pt.dt_venc, 'MM')
       and to_char(pt.dt_venc, 'YYYY')           = to_char(sysdate, 'YYYY')
       and pt.vlr_pg is null;   
-   
+
+dbms_output.put_line('teste');
       
    vn_totalrec := 0;
    if vn_contalinha > 0 then
@@ -61,7 +62,7 @@ BEGIN
 --Inicia Card bg-warning        
          htp.p('<div class="card bg-warning text-black" style="width:100%">');
 
-            htp.p('<div style="font-size: 18px; class="card-header">');
+            htp.p('<div style="font-size: 18px; class="card-header P-5">');
                htp.p('<br>');   
                htp.p('<div class="row">');
                   htp.p('<div class="col" align="center";> <span aria-hidden="true" class="fa fa-warning fa-2x fa-anim-horizontal-shake"></span></div>');
@@ -75,12 +76,12 @@ BEGIN
             ---identificação dos itens / abre card-body   
             htp.p('<div style="font-size: 16px" class="card-body">');
                htp.p('<hr>');        
-               htp.p('<div class="row">');  
-                  htp.p('<div class="col"> <strong> ID                    </strong>   </div>');
-        --          htp.p('<div class="col">          <strong> CLIENTE              </strong>   </div>');
-                  htp.p('<div class="col">          <strong> Vencimento            </strong>   </div>');
-                  htp.p('<div class="col"> <strong> Valor                 </strong>   </div>');
-                  htp.p('<div class="col">         <strong> Situação              </strong>   </div>');
+               htp.p('<div class="row p-4 ">');  
+                  htp.p('<div class="col-3"> <strong> TÍTULO     </strong>   </div>');
+                  htp.p('<div class="col-3"> <strong> CLIENTE    </strong>   </div>');
+                  htp.p('<div class="col-2"> <strong> VENCIMENTO </strong>   </div>');
+                  htp.p('<div class="col-2"> <strong> VALOR      </strong>   </div>');
+                  htp.p('<div class="col-2"> <strong> SITUAÇÃO   </strong>   </div>');
                htp.p('</div>');   
                htp.p('<hr>');
                
@@ -110,12 +111,12 @@ BEGIN
               begin
                  vn_totalrec := vn_totalrec + reg1.vlr;
                
-                 htp.p('<div style="font-size: 14px" class="row">');
-                    htp.p('<div class="col"> <strong> '||reg1.titrec_id                           ||' </strong>  </div>');
-            --        htp.p('<div class="col">          <strong> '||reg1.nome                                ||' </strong>  </div>');
-                    htp.p('<div class="col"> <strong> '||to_char(reg1.dt_venc, 'DD/MM/YYYY')      ||' </strong>  </div>');
-                    htp.p('<div class="col"> <strong> '||to_char(reg1.vlr, 'fml999G999G990D00')   ||' </strong>  </div>');
-                    htp.p('<div class="col"> <strong> '||reg1.sit_titrec                          ||' </strong>  </div>');
+                 htp.p('<div style="font-size: 14px" class="row p-4">');
+                    htp.p('<div class="col-3"> <strong> '||reg1.titrec_id                           ||' </strong>  </div>');
+                    htp.p('<div class="col-3"> <strong> '||substr(reg1.nome,1,21)                   ||' </strong>  </div>');
+                    htp.p('<div class="col-2"> <strong> '||to_char(reg1.dt_venc, 'DD/MM/YYYY')      ||' </strong>  </div>');
+                    htp.p('<div class="col-2"> <strong> '||to_char(reg1.vlr, 'fml999G999G990D00')   ||' </strong>  </div>');
+                    htp.p('<div class="col-2"> <strong> '||reg1.sit_titrec                          ||' </strong>  </div>');
                  htp.p('</div>');
                  
                  if reg1.dt_venc <= sysdate then --altera a o título para 'EM ATRASO'.

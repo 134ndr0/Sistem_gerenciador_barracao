@@ -105,12 +105,12 @@ BEGIN
                  , vn_vlrpgttl_parctitrec
                  , vv_nome_clie              
               from venda         ve
-                  , clie          cl
+                 , clie          cl
                  , pessoa        pe
                  , tit_rec       tr
                  , vist_tit_rec  vtr
                  , parc_tit_rec  ptr
-              where ve.clie_id   = cl.clie_id
+             where ve.clie_id   = cl.clie_id
                and ve.clie_id   = en_clie_id
                and cl.pessoa_id = pe.pessoa_id
                and ve.venda_id  = tr.venda_id
@@ -120,30 +120,48 @@ BEGIN
                and tr.sit       = 2 -- pago
                and ve.dt_venda between en_dt_inic and en_dt_fim
                group by pe.nome;
+            
               
-            vn_lucro_ttl := vn_vlrpgttl_parctitrec + vn_vlrpg_visttitrec;
-         
+            if vn_vlrpg_visttitrec is null and vn_vlrpgttl_parctitrec is not null then
+               vn_lucro_ttl := vn_vlrpgttl_parctitrec;
+               
+            elsif vn_vlrpg_visttitrec is not null and vn_vlrpgttl_parctitrec is null then
+               vn_lucro_ttl := vn_vlrpg_visttitrec; 
+            
+            else 
+               vn_lucro_ttl := vn_vlrpgttl_parctitrec + vn_vlrpg_visttitrec;
+            
+            end if;
+            
+            htp.p('<br>');
+            htp.p('<div class="container border bg-light p-3">');
+               htp.p('<div class="row text-center">');
+                  htp.p('<div class="col"> <h3> <strong> Qtde de vendas neste período    </strong> </h3> </div>');
+                  htp.p('<div class="col"> <h3> <strong> Qtde de lucro (Título pagos)    </strong> </h3> </div>');
+                  htp.p('<div class="col"> <h3> <strong> Cliente                         </strong> </h3> </div>');
+               htp.p('</div>');
+               htp.p('<div class="row border text-center">');
+                  htp.p('<div class="col"><span class="cor-texto1"><strong> <h3> '||vn_qtdevenda||' </h3> </strong></span></div>');
+                  htp.p('<div class="col"><span class="cor-texto1"><strong> <h3> '||to_char(vn_lucro_ttl, 'fml999G999G990D00')||' </h3> </strong></span></div>');
+                  htp.p('<div class="col"><span class="cor-texto1"><strong> <h3> '||UPPER(vv_nome_clie)||' </h3> </strong></span></div>');
+                htp.p('</div>');
+            htp.p('</div>');
+            
          exception
+            when no_data_found then 
+               htp.p('<br>');
+               htp.p('<div class="container border p-3 bg-light">');
+                  htp.p('<div class="row">');
+                     htp.p('<div class="col"> Nenhuma venda realizada para este cliente neste período!</div>');
+                  htp.p('</div>');
+               htp.p('</div>');
             when others then
                if sn_cd_erro is null then
                   sn_cd_erro := 90100;
                end if;
                raise;
          end;
-             
-         htp.p('<br>');
-         htp.p('<div class="container border bg-light p-3">');
-            htp.p('<div class="row text-center">');
-               htp.p('<div class="col"> <h3> <strong> Qtde de vendas neste período    </strong> </h3> </div>');
-               htp.p('<div class="col"> <h3> <strong> Qtde de lucro (Título pagos)    </strong> </h3> </div>');
-               htp.p('<div class="col"> <h3> <strong> Cliente                         </strong> </h3> </div>');
-            htp.p('</div>');
-            htp.p('<div class="row border text-center">');
-               htp.p('<div class="col"><span class="cor-texto1"><strong> <h3> '||vn_qtdevenda||' </h3> </strong></span></div>');
-               htp.p('<div class="col"><span class="cor-texto1"><strong> <h3> '||to_char(vn_lucro_ttl, 'fml999G999G990D00')||' </h3> </strong></span></div>');
-               htp.p('<div class="col"><span class="cor-texto1"><strong> <h3> '||UPPER(vv_nome_clie)||' </h3> </strong></span></div>');
-             htp.p('</div>');
-         htp.p('</div>');               
+                        
       end if;
    end if;
       
