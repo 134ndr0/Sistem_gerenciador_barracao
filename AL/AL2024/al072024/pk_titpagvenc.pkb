@@ -110,7 +110,7 @@ BEGIN
                            and tp.pedcompra_id  =  pc.pedcompra_id
                            and pr.prod_id       =  pc.prod_id
                            and pr.pessoa_id     =  pe.pessoa_id
-                           order by pt.parctitpag_id)
+                           order by pt.dt_venc DESC)
                            
            loop
               begin
@@ -191,7 +191,8 @@ BEGIN
                        and tr.sit           not in ( 2, 4 ) --PAGO/CANCELADO
                        and to_char(sysdate, 'DD')      + vn_qtdedias = to_char(pt.dt_venc, 'DD')
                        and to_char(sysdate, 'MM')      = to_char(pt.dt_venc, 'MM')
-                       and to_char(pt.dt_venc, 'YYYY') = to_char(sysdate, 'YYYY')) 
+                       and to_char(pt.dt_venc, 'YYYY') = to_char(sysdate, 'YYYY')
+                       order by pt.dt_venc DESC) 
             
         loop
            begin
@@ -211,7 +212,7 @@ BEGIN
                     htp.p('<br>');  
                     htp.p('<hr>');
                        htp.p('<div class="row" align="center";>');
-                          htp.p('<div class="col "> <strong>  Id                               </strong> </div>');
+                          htp.p('<div class="col "> <strong>  Título                                  </strong> </div>');
                       --    htp.p('<div class="col "> <strong>  Produtor                                </strong> </div>');
                           htp.p('<div class="col "> <strong>  Data Vencimento                         </strong> </div>');
                           htp.p('<div class="col "> <strong>  Valor                                   </strong> </div>');
