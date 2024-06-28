@@ -1,4 +1,4 @@
-create or replace package body pk_titrecvenc is
+   create or replace package body pk_titrecvenc is
 
 procedure pkb_html_titrecvenc ( sv_sistema   out nocopy varchar2
                               , sv_processo  out nocopy varchar2
@@ -105,7 +105,7 @@ dbms_output.put_line('teste');
                            and tr.venda_id                 =  ve.venda_id
                            and ve.clie_id                  =  cl.clie_id
                            and cl.pessoa_id                =  pe.pessoa_id
-                           order by pt.parctitrec_id)
+                           order by pt.dt_venc DESC)
                            
            loop
               begin
@@ -188,7 +188,8 @@ dbms_output.put_line('teste');
                        and tr.sit                 not in (2, 4)  --diferente de pago e cancelado
                        and to_char(sysdate, 'DD')      + vn_qtdedias = to_char(pt.dt_venc, 'DD')
                        and to_char(sysdate, 'MM')      = to_char(pt.dt_venc, 'MM')
-                       and to_char(pt.dt_venc, 'YYYY') = to_char(sysdate, 'YYYY'))
+                       and to_char(pt.dt_venc, 'YYYY') = to_char(sysdate, 'YYYY')
+                       order by pt.dt_venc DESC)
                       
          loop
             begin 
@@ -207,7 +208,7 @@ dbms_output.put_line('teste');
                         htp.p('<br>');  
                         htp.p('<hr>');
                         htp.p('<div class="row" align="center";>');
-                           htp.p('<div class="col "> <strong>  Id                                       </strong> </div>');
+                           htp.p('<div class="col "> <strong>  Título                                   </strong> </div>');
                      --      htp.p('<div class="col "> <strong>  Cliente                                  </strong> </div>');
                            htp.p('<div class="col "> <strong>  Data Vencimento                          </strong> </div>');
                            htp.p('<div class="col "> <strong>  Valor                                    </strong> </div>');

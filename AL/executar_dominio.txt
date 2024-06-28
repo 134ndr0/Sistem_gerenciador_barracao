@@ -1,5 +1,0 @@
-insert into dominio ( dominio, vlr, descr ) values ( 'PED_COMPRA.SIT', 2  , 'CANCELADO' )
-
-------------------------------------------------------------------
-
-insert into dominio ( dominio, vlr, descr ) values ( '' ,  , '')

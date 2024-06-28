@@ -168,7 +168,7 @@ BEGIN
                   and tr.titrec_id     = en_titrec_id
                   and tr.venda_id      = ve.venda_id
                   and tr.venda_id      = en_venda_id
-                  and tr.tirec_id     != 4 -- diferente de cancelado
+                  and tr.titrec_id     != 4 -- diferente de cancelado
                   group by ve.qtde_parc)
    loop
       begin          
