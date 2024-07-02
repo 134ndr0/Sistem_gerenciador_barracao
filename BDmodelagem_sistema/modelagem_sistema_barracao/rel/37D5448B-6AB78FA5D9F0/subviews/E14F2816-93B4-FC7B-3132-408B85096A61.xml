@@ -16,7 +16,7 @@
 <objectViews>
 <OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="712A4D73-D6EC-3350-9A95-A8BEF4018415" otype="Table" vid="0A100BB9-8CA0-FC58-8742-DAAE6548AC3E">
 <hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
-<bounds x="295" y="71" width="198" height="74"/>
+<bounds x="81" y="1" width="198" height="130"/>
 </OView>
 </objectViews>
 </Diagram>

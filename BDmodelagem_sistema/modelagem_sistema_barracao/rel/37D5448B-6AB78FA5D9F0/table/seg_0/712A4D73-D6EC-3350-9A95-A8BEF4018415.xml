@@ -33,6 +33,39 @@
 <ownDataTypeParameters>100,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
+<Column name="cnpj_raiz" id="0F97EEEA-BD99-B946-F147-22FD89A62F59">
+<createdBy>SuporteMocho</createdBy>
+<createdTime>2024-06-28 14:41:21 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>8</dataTypePrecision>
+<ownDataTypeParameters>,8,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="cnpj_filial" id="2E008129-5C6E-C4F1-3C23-F97FD37F3598">
+<createdBy>SuporteMocho</createdBy>
+<createdTime>2024-06-28 14:41:39 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>4</dataTypePrecision>
+<ownDataTypeParameters>,4,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="cnpj_dv" id="F848F5EA-4309-E496-94CD-CC6DC4D30633">
+<createdBy>SuporteMocho</createdBy>
+<createdTime>2024-06-28 14:41:58 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>2</dataTypePrecision>
+<ownDataTypeParameters>,2,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
 </columns>
 <indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
 <ind_PK_UK id="5B7A02A1-C4D3-22D1-68A7-6F9F454A37AC" name="emprclie_pk">
@@ -44,6 +77,16 @@
 <isSurrogateKey>false</isSurrogateKey>
 <indexColumnUsage>
 <colUsage columnID="58BE6CF5-71CA-DA7E-A8D7-3D2F9BF65922"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="ACDBD99A-5667-2CA8-1A85-4B8A0DF7A511" name="emprclie1_uk">
+<createdBy>SuporteMocho</createdBy>
+<createdTime>2024-06-28 14:43:16 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="0F97EEEA-BD99-B946-F147-22FD89A62F59"/>
 </indexColumnUsage>
 </ind_PK_UK>
 </indexes>

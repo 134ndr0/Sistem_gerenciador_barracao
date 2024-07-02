@@ -1,0 +1,37 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Diagram class="oracle.dbtools.crest.swingui.relational.DPVRelationalSubView" name="ABAST - Abastecimento Veiculos Internos" id="E21D50E7-06C4-02E2-25BD-B63B18EED7D9">
+<createdBy>SuporteMocho</createdBy>
+<modifiedBy>SuporteMocho</modifiedBy>
+<createdTime>2024-06-28 14:47:30 UTC</createdTime>
+<autoRoute>false</autoRoute>
+<boxInbox>true</boxInbox>
+<showLegend>false</showLegend>
+<showLabels>false</showLabels>
+<showRelAttributes>false</showRelAttributes>
+<gridEnabled>false</gridEnabled>
+<showGrid>false</showGrid>
+<diagramColor>-1</diagramColor>
+<display>false</display>
+<notation>1</notation>
+<objectViews>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="93435684-2588-8104-35F6-9BD4D8D9D8DE" otype="Table" vid="366C5C84-85D2-3A03-DE97-850807574EF4">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="407" y="62" width="191" height="116"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="AC2D5B2E-2B4B-5928-D07B-C149652A5A6F" otype="Table" vid="7468227F-6E2D-8911-79A6-91FD6B8DCDA5">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="74" y="50" width="213" height="164"/>
+</OView>
+</objectViews>
+<connectors>
+<Connector class="oracle.dbtools.crest.swingui.relational.TVFKRelation" oid="2C5ECEF9-A95D-3456-8250-8EA4FA5267FD" otype="FKIndexAssociation" vid_source="366C5C84-85D2-3A03-DE97-850807574EF4" vid_target="7468227F-6E2D-8911-79A6-91FD6B8DCDA5">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="407" y="135"/>
+<point x="287" y="135"/>
+</points>
+</Connector>
+</connectors>
+</Diagram>

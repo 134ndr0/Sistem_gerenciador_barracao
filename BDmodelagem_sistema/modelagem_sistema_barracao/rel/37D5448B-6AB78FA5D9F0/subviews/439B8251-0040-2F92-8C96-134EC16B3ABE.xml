@@ -1,0 +1,37 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Diagram class="oracle.dbtools.crest.swingui.relational.DPVRelationalSubView" name="VEIC - Veículos internos" id="439B8251-0040-2F92-8C96-134EC16B3ABE">
+<createdBy>SuporteMocho</createdBy>
+<modifiedBy>SuporteMocho</modifiedBy>
+<createdTime>2024-06-28 14:48:34 UTC</createdTime>
+<autoRoute>false</autoRoute>
+<boxInbox>true</boxInbox>
+<showLegend>false</showLegend>
+<showLabels>false</showLabels>
+<showRelAttributes>false</showRelAttributes>
+<gridEnabled>false</gridEnabled>
+<showGrid>false</showGrid>
+<diagramColor>-1</diagramColor>
+<display>false</display>
+<notation>1</notation>
+<objectViews>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="0A80C4A4-4EAC-ABDA-5134-CD3335392CE0" otype="Table" vid="5551C815-B623-A6EA-DB45-52797C3A2B9D">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="474" y="55" width="220" height="94"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="93435684-2588-8104-35F6-9BD4D8D9D8DE" otype="Table" vid="3AF7DBE8-A8FB-E9A5-CA5F-FC3151D6A301">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="129" y="47" width="191" height="116"/>
+</OView>
+</objectViews>
+<connectors>
+<Connector class="oracle.dbtools.crest.swingui.relational.TVFKRelation" oid="B655D1F9-1FF7-CBC4-D817-A5542684B955" otype="FKIndexAssociation" vid_source="3AF7DBE8-A8FB-E9A5-CA5F-FC3151D6A301" vid_target="5551C815-B623-A6EA-DB45-52797C3A2B9D">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="320" y="102"/>
+<point x="474" y="102"/>
+</points>
+</Connector>
+</connectors>
+</Diagram>
