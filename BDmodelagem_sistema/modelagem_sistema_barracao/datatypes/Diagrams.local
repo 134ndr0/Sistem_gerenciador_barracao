@@ -1,4 +1,4 @@
 <?xml version = '1.0' encoding = 'UTF-8'?>
 <oracle.dbtools.crest.model.design.datatypes.DataTypesDesign>
-   <object objectType="main_view" objectID="4F741682-B2B3-80F6-5DA1-5BABE8E74D33" name="DataTypes" visible="false"/>
+   <object objectType="main_view" objectID="4F741682-B2B3-80F6-5DA1-5BABE8E74D33" name="" visible="false"/>
 </oracle.dbtools.crest.model.design.datatypes.DataTypesDesign>

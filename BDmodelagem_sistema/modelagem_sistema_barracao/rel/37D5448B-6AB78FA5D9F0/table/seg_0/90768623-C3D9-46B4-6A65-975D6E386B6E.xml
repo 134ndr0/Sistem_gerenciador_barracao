@@ -1,0 +1,82 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="90768623-C3D9-46B4-6A65-975D6E386B6E" name="motorista">
+<createdBy>SuporteMocho</createdBy>
+<createdTime>2024-06-28 15:14:22 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<ordsAlias>table_33</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="motorista_id" id="59A60190-FC27-7418-C800-19D106B4F84D">
+<createdBy>SuporteMocho</createdBy>
+<createdTime>2024-06-28 15:15:02 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="dt_inic" id="F9420C43-46D9-D444-508D-A2F241055A48">
+<createdBy>SuporteMocho</createdBy>
+<createdTime>2024-06-28 15:16:08 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="dt_fim" id="F5A91B87-232B-A29C-C4B0-EE5C8ADAA5E4">
+<createdBy>SuporteMocho</createdBy>
+<createdTime>2024-06-28 15:16:08 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="pessoa_id" id="3183887A-8B65-450C-6F3B-0676DCE3797E">
+<createdBy>SuporteMocho</createdBy>
+<createdTime>2024-06-28 15:16:44 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>15</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="94FF88D5-4B58-BEFD-B30D-40EBA661AED9" referredColumn="F09B9E0E-C933-A0F4-BF70-A9621223FD60"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="4A036DA4-DEC1-6DB4-BB9E-80EE626410A0" name="motorista_pk">
+<createdBy>SuporteMocho</createdBy>
+<createdTime>2024-06-28 15:15:02 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="59A60190-FC27-7418-C800-19D106B4F84D"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="2CE835ED-6C1E-CB30-F68D-A17710DF793A" name="pessoa_fk">
+<createdBy>SuporteMocho</createdBy>
+<createdTime>2024-06-28 15:16:44 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="3183887A-8B65-450C-6F3B-0676DCE3797E"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

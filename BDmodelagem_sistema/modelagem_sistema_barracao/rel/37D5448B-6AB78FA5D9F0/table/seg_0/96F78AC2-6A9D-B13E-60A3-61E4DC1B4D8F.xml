@@ -1,0 +1,61 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="96F78AC2-6A9D-B13E-60A3-61E4DC1B4D8F" name="r_motorist_veicv1">
+<createdBy>SuporteMocho</createdBy>
+<createdTime>2024-06-28 15:24:34 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<ordsAlias>table_34</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="rmotoristveic_id" id="DF04F7A4-7071-8E92-F7BC-017D3583A1D2">
+<createdBy>SuporteMocho</createdBy>
+<createdTime>2024-06-28 15:24:34 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="veiculo_id" id="0353BDE4-360A-7EF4-7B36-98422A4732F7">
+<createdBy>SuporteMocho</createdBy>
+<createdTime>2024-06-28 15:24:34 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="EC9DD0EB-DE32-18D2-FB28-7885B5259FA8" referredColumn="6F8BDEDD-DDF0-5CFE-7C84-D1C190EBA86E"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="BB378709-E6D8-69FB-A58F-E0C9D0452EEB" name="r_motorist_veicv1_PK">
+<createdBy>SuporteMocho</createdBy>
+<createdTime>2024-06-28 15:24:34 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="DF04F7A4-7071-8E92-F7BC-017D3583A1D2"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="18EE9E7C-A810-3115-C259-F11DF1B730EA" name="r_motorist_veicv1_veiculo_FK">
+<createdBy>SuporteMocho</createdBy>
+<createdTime>2024-06-28 15:24:34 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="0353BDE4-360A-7EF4-7B36-98422A4732F7"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

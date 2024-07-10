@@ -1,0 +1,84 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="93435684-2588-8104-35F6-9BD4D8D9D8DE" name="veiculo">
+<createdBy>SuporteMocho</createdBy>
+<createdTime>2024-06-28 14:49:08 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<ordsAlias>table_32</ordsAlias>
+<beforeDrop><![CDATA[insert into dominio ( dominio, vlr, descr) values ( 'VEICULO.SIT', 0, 'INATIVO');
+/
+insert into dominio ( dominio, vlr, descr) values ( 'VEICULO.SIT', 1, 'ATIVO');
+/]]></beforeDrop>
+<shouldGeneratescript>true</shouldGeneratescript>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="veiculo_id" id="6F8BDEDD-DDF0-5CFE-7C84-D1C190EBA86E">
+<createdBy>SuporteMocho</createdBy>
+<createdTime>2024-06-28 14:49:38 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="descr" id="8B2D7321-C19E-F102-C76C-3D8652EC4584">
+<createdBy>SuporteMocho</createdBy>
+<createdTime>2024-06-28 14:50:05 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100</dataTypeSize>
+<ownDataTypeParameters>100,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="placa" id="D8DAB1F1-C742-52E6-F742-7861C52B2196">
+<createdBy>SuporteMocho</createdBy>
+<createdTime>2024-06-28 14:50:47 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>8</dataTypeSize>
+<ownDataTypeParameters>8,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="sit" id="3447A7D7-D902-330D-C263-065B7AC39BC6">
+<createdBy>SuporteMocho</createdBy>
+<createdTime>2024-06-28 14:51:33 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>2</dataTypePrecision>
+<ownDataTypeParameters>,2,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="1A9A8345-02A2-6E26-8946-016C27C4D27C" name="veiculo_pk">
+<createdBy>SuporteMocho</createdBy>
+<createdTime>2024-06-28 14:49:38 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="6F8BDEDD-DDF0-5CFE-7C84-D1C190EBA86E"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="3BB136C4-F278-5AA4-9F90-7917FEAAFA4C" name="veiculo1_uk">
+<createdBy>SuporteMocho</createdBy>
+<createdTime>2024-06-28 14:55:02 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="D8DAB1F1-C742-52E6-F742-7861C52B2196"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

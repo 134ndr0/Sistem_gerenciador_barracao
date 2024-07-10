@@ -1,0 +1,115 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="AC2D5B2E-2B4B-5928-D07B-C149652A5A6F" name="abast_veic_interno">
+<createdBy>SuporteMocho</createdBy>
+<createdTime>2024-06-28 14:48:04 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<ordsAlias>table_31</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="abastveicint_id" id="D6C7A744-2C4F-0D55-3B05-19F199E45A30">
+<createdBy>SuporteMocho</createdBy>
+<createdTime>2024-06-28 15:04:08 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="dt_incl" id="BCFD27AC-FDC3-5698-1997-0D6E31A76E74">
+<createdBy>SuporteMocho</createdBy>
+<createdTime>2024-06-28 15:04:20 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="qtde_ltrs" id="5EF84CA6-1525-B60A-B37A-D7C6C56720D0">
+<createdBy>SuporteMocho</createdBy>
+<createdTime>2024-06-28 15:04:40 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="vlr_pg" id="4728D342-B92A-810E-BC2D-176CD4E84529">
+<createdBy>SuporteMocho</createdBy>
+<createdTime>2024-06-28 15:05:26 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="obs" id="74D5160E-CADD-A51F-ABC7-98FB08085180">
+<createdBy>SuporteMocho</createdBy>
+<createdTime>2024-06-28 15:05:59 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100</dataTypeSize>
+<ownDataTypeParameters>100,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="dt_abast" id="B6E85062-2A44-6433-4EE4-15C5B9038035">
+<createdBy>SuporteMocho</createdBy>
+<createdTime>2024-06-28 15:07:15 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="veiculo_id" id="95FDB309-4299-70C5-E948-37BC8677589F">
+<createdBy>SuporteMocho</createdBy>
+<createdTime>2024-06-28 15:11:49 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="2C5ECEF9-A95D-3456-8250-8EA4FA5267FD" referredColumn="6F8BDEDD-DDF0-5CFE-7C84-D1C190EBA86E"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="D12F95D9-456A-0E66-403D-028F0C498E1F" name="abastveicint_pk">
+<createdBy>SuporteMocho</createdBy>
+<createdTime>2024-06-28 15:04:08 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="D6C7A744-2C4F-0D55-3B05-19F199E45A30"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="E2C1B855-134D-AE9D-F89C-A413A957DB33" name="abastveicint_veic_fk">
+<createdBy>SuporteMocho</createdBy>
+<createdTime>2024-06-28 15:11:49 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="95FDB309-4299-70C5-E948-37BC8677589F"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

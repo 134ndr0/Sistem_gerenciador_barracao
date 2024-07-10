@@ -1,5 +1,5 @@
 <?xml version = '1.0' encoding = 'UTF-8'?>
-<Diagram class="oracle.dbtools.crest.swingui.relational.DPVRelationalSubView" name="CONFIG_USU - Configurações usuários" id="E78829BE-9009-3117-2690-53262E1E54D1">
+<Diagram class="oracle.dbtools.crest.swingui.relational.DPVRelationalSubView" name="CONF_USU - Configurações usuários" id="E78829BE-9009-3117-2690-53262E1E54D1">
 <createdBy>Mocho 02</createdBy>
 <modifiedBy>Mocho 02</modifiedBy>
 <createdTime>2024-05-09 21:20:47 UTC</createdTime>
@@ -13,25 +13,4 @@
 <diagramColor>-1</diagramColor>
 <display>false</display>
 <notation>1</notation>
-<objectViews>
-<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="4A62E365-D7A9-B9A9-3A23-A416F4950E66" otype="Table" vid="2C10516D-BC6D-3740-35F2-81F863AAA54F">
-<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
-<bounds x="163" y="58" width="198" height="150"/>
-</OView>
-<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="712A4D73-D6EC-3350-9A95-A8BEF4018415" otype="Table" vid="B1847C49-1D2E-CBE1-5D8C-3846F739CC36">
-<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
-<bounds x="469" y="55" width="198" height="74"/>
-</OView>
-</objectViews>
-<connectors>
-<Connector class="oracle.dbtools.crest.swingui.relational.TVFKRelation" oid="DF070B56-7DC8-0C59-809E-FD112AB1A360" otype="FKIndexAssociation" vid_source="B1847C49-1D2E-CBE1-5D8C-3846F739CC36" vid_target="2C10516D-BC6D-3740-35F2-81F863AAA54F">
-<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
-<backgroundColor>-16777216</backgroundColor>
-<lineWidth>1</lineWidth>
-<points>
-<point x="469" y="93"/>
-<point x="333" y="112"/>
-</points>
-</Connector>
-</connectors>
 </Diagram>
