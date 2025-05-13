@@ -4,6 +4,83 @@
 <createdTime>2023-07-03 14:29:02 UTC</createdTime>
 <ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
 <ordsAlias>table_11</ordsAlias>
+<endOfScript><![CDATA[ insert into dominio values( dominio_seq.nextval, 'CLIE.SIT',  'INATIVO', 0 ); 
+ / 
+ insert into dominio values( dominio_seq.nextval, 'CLIE.SIT',  'ATIVO', 1 ); 
+ / 
+ insert into dominio values( dominio_seq.nextval, 'FORN.SIT',  'INATIVO', 0 ); 
+ / 
+ insert into dominio values( dominio_seq.nextval, 'FORN.SIT',  'ATIVO', 1 ); 
+ / 
+ insert into dominio values( dominio_seq.nextval, 'FRETES.SIT',  'CANCELADO', 2 ); 
+ / 
+ insert into dominio values( dominio_seq.nextval, 'FRETES.SIT',  'EM ANDAMENTO', 0 ); 
+ / 
+ insert into dominio values( dominio_seq.nextval, 'FRETES.SIT',  'CONCLUÍDO', 1 ); 
+ / 
+ insert into dominio values( dominio_seq.nextval, 'PED_COMPRA.PERIOD_PARC',  'QUINZENAL', 1 ); 
+ / 
+ insert into dominio values( dominio_seq.nextval, 'PED_COMPRA.PERIOD_PARC',  'SEMANAL', 2 );
+ / 
+ insert into dominio values( dominio_seq.nextval, 'PED_COMPRA.PERIOD_PARC',  'DIA ESPECÍFICO', 3 ); 
+ / 
+ insert into dominio values( dominio_seq.nextval, 'PED_COMPRA.PERIOD_PARC',  'MENSAL', 0 ); 
+ / 
+ insert into dominio values( dominio_seq.nextval, 'PED_COMPRA.SIT',  'CONCLUÍDO', 1 );
+ / 
+ insert into dominio values( dominio_seq.nextval, 'PED_COMPRA.SIT',  'EM ANDAMENTO', 0 ); 
+ / 
+ insert into dominio values( dominio_seq.nextval, 'PED_COMPRA.SIT',  'CANCELADO', 2 );
+ / 
+ insert into dominio values( dominio_seq.nextval, 'PED_COMPRA.TPPAG',  'PARCELADO', 1 );
+ / 
+ insert into dominio values( dominio_seq.nextval, 'PED_COMPRA.TPPAG',  'Á VISTA', 0 );
+ / 
+ insert into dominio values( dominio_seq.nextval, 'PROD.SIT',  'ATIVO', 1 ); 
+ / 
+ insert into dominio values( dominio_seq.nextval, 'PROD.SIT',  'INATIVO', 0 );
+ / 
+ insert into dominio values( dominio_seq.nextval, 'TITREC.SIT',  'PAGO', 2 );
+ / 
+ insert into dominio values( dominio_seq.nextval, 'TITREC.SIT',  'EM ATRASO', 3 );
+ / 
+ insert into dominio values( dominio_seq.nextval, 'TITREC.SIT',  'CANCELADO', 4 ); 
+ / 
+ insert into dominio values( dominio_seq.nextval, 'TITREC.SIT',  'PAGO PARCIAL', 1 );
+ / 
+ insert into dominio values( dominio_seq.nextval, 'TITREC.SIT',  'PENDENTE', 0 ); 
+ / 
+ insert into dominio values( dominio_seq.nextval, 'TIT_PAG.SIT',  'CANCELADO', 4 ); 
+ / 
+ insert into dominio values( dominio_seq.nextval, 'TIT_PAG.SIT',  'EM ATRASO', 3 );
+ / 
+ insert into dominio values( dominio_seq.nextval, 'TIT_PAG.SIT',  'PAGO', 2 );
+ / 
+ insert into dominio values( dominio_seq.nextval, 'TIT_PAG.SIT',  'PAGO PARCIAL', 1 );
+ / 
+ insert into dominio values( dominio_seq.nextval, 'TIT_PAG.SIT',  'PENDENTE', 0 ); 
+ / 
+ insert into dominio values( dominio_seq.nextval, 'VENDA.SIT',  'EM ANDAMENTO', 0 );
+ / 
+ insert into dominio values( dominio_seq.nextval,'VENDA.SIT',  'CONCLUÍDO', 1 );
+ / 
+ insert into dominio values( dominio_seq.nextval, 'VENDA.SIT',  'ENCERRADO', 2 );
+ / 
+ insert into dominio values( dominio_seq.nextval, 'VENDA.SIT',  'CANCELADO', 3);
+ /
+ insert into dominio values( dominio_seq.nextval, 'VENDA_PERIODPARC.SIT',  'DATA ESPECÍFICA', 4 );
+ / 
+ insert into dominio values( dominio_seq.nextval, 'VENDA_PERIODPARC.SIT',  'QUINZENAL', 2 );
+ / 
+ insert into dominio values( dominio_seq.nextval, 'VENDA_PERIODPARC.SIT',  'SEMANAL', 1 );
+ / 
+ insert into dominio values( dominio_seq.nextval, 'VENDA_PERIODPARC.SIT',  'MENSAL', 3 );
+ / 
+ insert into dominio values( dominio_seq.nextval, 'VENDA_TPREC.SIT',  'PARCELADO', 1 );
+ / 
+ insert into dominio values( dominio_seq.nextval, 'VENDA_TPREC.SIT',  'Á VISTA', 0 );
+ / ]]></endOfScript>
+<shouldGeneratescript>true</shouldGeneratescript>
 <allowColumnReorder>false</allowColumnReorder>
 <existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
 <parsed>true</parsed>
