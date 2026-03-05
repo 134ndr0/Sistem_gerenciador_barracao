@@ -62,7 +62,7 @@
  / 
  insert into dominio values( dominio_seq.nextval, 'VENDA.SIT',  'EM ANDAMENTO', 0 );
  / 
- insert into dominio values( dominio_seq.nextval,'VENDA.SIT',  'CONCLUÍDO', 1 );
+ insert into dominio values( dominio_seq.nextval, 'VENDA.SIT',  'CONCLUÍDO', 1 );
  / 
  insert into dominio values( dominio_seq.nextval, 'VENDA.SIT',  'ENCERRADO', 2 );
  / 

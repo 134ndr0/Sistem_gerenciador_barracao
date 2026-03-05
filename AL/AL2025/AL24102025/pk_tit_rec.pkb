@@ -415,10 +415,7 @@ procedure pkb_incfrete ( en_fretes_id fretes.fretes_id%type
                        , sn_cd_erro   out nocopy number
                        ) is
                        
-   vv_obs         venda.obs%type;
-   vd_data_atual  date;
    vn_vlrttl      number(10,2);
-   vn_somavlrttl  number(10,2);
    
                           
 BEGIN
