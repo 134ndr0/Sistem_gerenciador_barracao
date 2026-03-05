@@ -3,6 +3,7 @@ CREATE OR REPLACE PACKAGE BODY pk_venda IS
 function fkg_qtde_venda( en_dt_inic   in  date 
                        , en_dt_fim    in  date 
                        , en_clie_id   in  clie.clie_id%type
+                       , en_sit_venda in  venda.sit%type
                        ) return number is
  
   vn_qtde_venda  number(10); 
@@ -19,11 +20,11 @@ BEGIN
      into vn_qtde_venda
      from venda   ve
         , clie    cl
-    where ve.clie_id = en_clie_id
-      and ve.clie_id = cl.clie_id
-      and cl.sit     = 1 --ativo
-      and ve.sit     = 1 --concluída;
-      and to_date(to_char(ve.dt_venda, 'DD/MM/YYYY'), 'DD/MM/YYYY') between to_date(to_char(en_dt_inic, 'DD/MM/YYYY'), 'DD/MM/YYYY') and to_date(to_char(en_dt_fim, 'DD/MM/YYYY'), 'DD/MM/YYYY');
+    where ve.clie_id  = en_clie_id
+      and ve.clie_id  = cl.clie_id
+      and cl.sit      = 1 --ativo
+      and ve.sit      = decode(en_sit_venda, null, ve.sit, en_sit_venda)
+      and ve.dt_venda  between en_dt_inic and en_dt_fim;
    
    return (vn_qtde_venda);
 
@@ -71,7 +72,7 @@ BEGIN
       and iv.produto_id = en_produto_id
       and ve.clie_id    = en_clie_id
       and ve.sit        = 1 --concluída
-      and to_date(to_char(ve.dt_venda, 'DD/MM/YYYY'), 'DD/MM/YYYY') between to_date(to_char(en_dt_inic, 'DD/MM/YYYY'), 'DD/MM/YYYY') and to_date(to_char(en_dt_fim, 'DD/MM/YYYY'), 'DD/MM/YYYY');
+      and ve.dt_venda between en_dt_inic and en_dt_fim;
       
     return (vn_qtde_prodvend);  
 EXCEPTION
@@ -149,6 +150,89 @@ EXCEPTION
       end if;
       
 END pkb_inc;
+
+procedure pkb_canc( en_venda_id  in   venda.venda_id%type 
+                  , sv_sistema   out  varchar2
+                  , sv_processo  out  varchar2
+                  , sv_msg_erro  out  varchar2
+                  , sn_cd_erro   out  number
+                  ) IS
+              
+   vn_lixo        number(1);
+   
+   ve_erro_local  exception;
+BEGIN
+   select 1
+     into vn_lixo 
+     from venda    ve
+        , tit_rec  tr
+    where ve.venda_id  = tr.venda_id
+      and tr.sit       in ( 1, 2) -- PAGO PARCIAL, PAGO
+      and ve.venda_id  = en_venda_id;
+      
+   sv_msg_erro := 'Não é possível cancelar essa venda, pois já existe um título a receber em andamento. Podendo estar pago ou em atraso. Verifique!';
+   sn_cd_erro  := 1;
+   raise ve_erro_local;
+      
+EXCEPTION
+   when no_data_found then 
+      begin 
+         update venda ve 
+            set ve.sit = 3 --CANCELADO
+          where ve.venda_id = en_venda_id;
+         
+         begin 
+            select 1 
+              into vn_lixo   
+              from tit_rec  tr 
+             where tr.venda_id = en_venda_id;
+             
+            begin
+               update tit_rec  tr
+                  set tr.sit = 4 --CANCELADO
+                where tr.venda_id = en_venda_id;
+            
+            exception
+               when others then 
+                  if sn_cd_erro is null then 
+                     sn_cd_erro := 90000;
+                  end if;
+                  raise;
+                  
+            end;
+             
+         exception
+            when no_data_found then 
+               null;
+               
+            when others then 
+               if sn_cd_erro is null then 
+                  sn_cd_erro := 90100;
+               end if;
+               raise;
+         end;
+         
+      exception
+         when others then 
+            if sn_cd_erro is null then 
+               sn_cd_erro := 90200;
+            end if;
+            raise;
+      end;
+   when ve_erro_local then 
+      sv_sistema  := 'SGB';             
+      sv_processo := 'PK_VENDA.PKB_CANC';
+      
+   when others then 
+      sv_sistema  := 'SGB';             
+      sv_processo := 'PK_VENDA.PKB_CANC';
+      sv_msg_erro := sqlerrm;
+      if sn_cd_erro is null then 
+         sn_cd_erro := 99999;
+      end if;
+         
+
+END pkb_canc;
       
 END pk_venda;
 /
