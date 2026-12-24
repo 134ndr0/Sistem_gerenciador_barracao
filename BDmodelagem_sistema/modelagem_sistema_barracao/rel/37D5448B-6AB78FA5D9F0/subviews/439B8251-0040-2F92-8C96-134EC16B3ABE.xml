@@ -8,7 +8,7 @@
 <showLegend>false</showLegend>
 <showLabels>false</showLabels>
 <showRelAttributes>false</showRelAttributes>
-<gridEnabled>false</gridEnabled>
+<gridEnabled>true</gridEnabled>
 <showGrid>false</showGrid>
 <diagramColor>-1</diagramColor>
 <display>false</display>
@@ -16,7 +16,7 @@
 <objectViews>
 <OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="0A80C4A4-4EAC-ABDA-5134-CD3335392CE0" otype="Table" vid="5551C815-B623-A6EA-DB45-52797C3A2B9D">
 <hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
-<bounds x="474" y="55" width="220" height="94"/>
+<bounds x="474" y="55" width="224" height="122"/>
 </OView>
 <OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="93435684-2588-8104-35F6-9BD4D8D9D8DE" otype="Table" vid="3AF7DBE8-A8FB-E9A5-CA5F-FC3151D6A301">
 <hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
@@ -29,8 +29,8 @@
 <backgroundColor>-16777216</backgroundColor>
 <lineWidth>1</lineWidth>
 <points>
-<point x="320" y="102"/>
-<point x="474" y="102"/>
+<point x="320" y="109"/>
+<point x="474" y="109"/>
 </points>
 </Connector>
 </connectors>
