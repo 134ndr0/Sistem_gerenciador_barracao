@@ -13,4 +13,10 @@
 <diagramColor>-1</diagramColor>
 <display>false</display>
 <notation>1</notation>
+<objectViews>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="48EFCB19-424D-4CA8-AE3A-C04D58549524" otype="Table" vid="9DCE4711-C6A5-4B15-B139-C5C4B0065FB3">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="100" y="100" width="210" height="175"/>
+</OView>
+</objectViews>
 </Diagram>

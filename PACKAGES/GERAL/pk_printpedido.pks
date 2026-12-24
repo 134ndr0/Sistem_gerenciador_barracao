@@ -1,4 +1,4 @@
-CREATE OR REPLACE PACKAGE pk_printpedido IS
+CREATE OR REPLACE PACKAGE          pk_printpedido IS
 
 function fkg_nroped( en_pedcompra_id  ped_compra.pedcompra_id%type ) return number;
 

@@ -1,4 +1,4 @@
-create or replace package pk_printvenda is
+CREATE OR REPLACE package          pk_printvenda is
 
 
   function fkg_nrovenda (en_venda_id  venda.venda_id%type) return number;
