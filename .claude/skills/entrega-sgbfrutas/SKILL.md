@@ -43,3 +43,4 @@ O fonte vigente de cada package fica em `PACKAGES/<pasta>/` (regra na skill `pad
 - **ADMIN** é necessário para parâmetros do banco (`alter system`, `alter database`). Não há conexão ADMIN salva: gere o script e o usuário roda.
 - O banco está em horário de Brasília (`SYSDATE_AT_DBTIMEZONE = TRUE`, `DBTIMEZONE = America/Sao_Paulo`).
 - **APEX**: aplicação 109, workspace `CAFRUTAS`, login customizado pela tabela `USUARIO` (`CD_USU_BD` = `:APP_USER`), não pelos usuários do workspace. Região de página não se edita por SQL: entregue o código para o usuário colar no Page Designer.
+- **Backup da aplicação após alterar página.** Sempre que uma página do APEX for alterada (o usuário colou código, criou ou excluiu região), exporte a aplicação e substitua `APEX/f109.sql`: rode `sqlcl.ps1 -Sql "apex export -applicationid 109 -dir <pasta temporária>"` e copie o `f109.sql` gerado para `APEX/`. Pronto quando `APEX/f109.sql` traz a data de hoje no cabeçalho ("Date and Time").

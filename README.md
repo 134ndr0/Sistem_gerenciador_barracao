@@ -1,44 +1,74 @@
----
+# Sistema Barracão
 
-# 🥑 CA-FRUTAS: Sistema de Gestão de Logística
+Sistema web de gestão para um barracão atacadista de frutas: fretes, vendas, pedidos de compra, contas a receber e a pagar, impressões e indicadores. Feito em Oracle APEX, com as regras de negócio em PL/SQL.
 
-O **CA-FRUTAS** é uma solução robusta desenvolvida para a empresa **CARLOS ALBERTO FERREIRA E OUTRA**, com o objetivo de centralizar e automatizar o controle de fretes e contabilidade logística, substituindo processos manuais e planilhas obsoletas por uma plataforma tecnológica de alta performance.
+## Funcionalidades
 
----
+| Módulo | O que faz |
+|---|---|
+| **Fretes** | Cadastro do frete e dos itens (quantidade, embalagem, produtor, valor de envio). Ao concluir, gera o título a receber. Impressão em duas vias com chave PIX e contato. |
+| **Vendas** | Cadastro da venda e dos itens, com recebimento à vista ou parcelado (semanal, quinzenal ou mensal). |
+| **Pedidos de compra** | Cadastro do pedido e dos itens, com pagamento à vista ou parcelado. Gera o título a pagar. |
+| **Contas a receber e a pagar** | Títulos gerados a partir de fretes, vendas e pedidos, sem duplicidade. Parcelas com resto na última, baixa de pagamentos e comprovantes para impressão. |
+| **Avisos** | Na tela inicial, os títulos a receber e a pagar vencidos ou a vencer. |
+| **Análise do barracão** | Dashboard com faturado, recebido, a receber e atrasado, faturamento dos últimos 12 meses, maiores clientes, a receber por tempo de atraso e maiores devedores. Filtro por mês, mês anterior, últimos 3 meses e ano. |
+| **Acesso** | Login próprio pela tabela `USUARIO`, com senha guardada como hash SHA-512 com salt. |
 
-## 📋 Contexto e Problema
+## Tecnologias
 
-Antes da implementação do sistema, a gestão da empresa baseava-se em:
+- **Oracle APEX 26.2** (Universal Theme) para as telas.
+- **PL/SQL** para regras de negócio, impressões em HTML e o dashboard (SVG gerado no navegador, sem biblioteca externa).
+- **Oracle Database 19c** (Autonomous Database).
+- **Oracle SQL Developer Data Modeler** para o modelo de dados.
+- **SQLcl** para compilar e exportar.
 
-* **Anotações manuais:** Suscetíveis a erros humanos e perda de dados.
-* **Planilhas isoladas:** Dificuldade na consolidação de dados e falta de histórico confiável.
-* **Lentidão no fechamento:** O processo de contabilização de fretes era moroso e pouco transparente.
+## Estrutura do repositório
 
-## 🚀 A Solução
+```
+APEX/
+  f109.sql                  Export da aplicação APEX (atualizado a cada alteração de página)
+BDmodelagem_sistema/        Modelo de dados (abrir o .dmd no Data Modeler)
+PACKAGES/
+  <TABELA>/                 Package com o nome da tabela que ela trata (ex.: TIT_REC/pk_tit_rec)
+  GERAL/                    Impressões, relatórios, dashboard e utilitários
+  BACKUP/                   Backup local antes de alterar uma package (fora do git)
+.claude/skills/             Padrão de código e roteiro de entrega
+```
 
-O CA-FRUTAS digitalizou toda a operação, permitindo o registro em tempo real, o armazenamento seguro em banco de dados relacional e a geração de relatórios precisos para a tomada de decisão.
+Cada package tem dois arquivos: `.pks` (especificação) e `.pkb` (corpo).
 
-## 🛠️ Tecnologias Utilizadas
+## Implantação
 
-O sistema foi construído utilizando o ecossistema da Oracle, garantindo segurança e escalabilidade:
+1. **Tabelas.** Gere o DDL pelo Data Modeler a partir de `BDmodelagem_sistema/` e rode no schema da aplicação.
+2. **Packages.** Compile todas as especificações (`.pks`) e depois todos os corpos (`.pkb`), no schema da aplicação. Para corrigir a ordem de dependência, recompile no final:
+   ```sql
+   exec dbms_utility.compile_schema( schema => user, compile_all => false );
+   select object_name, object_type from user_objects where status <> 'VALID';
+   ```
+3. **Aplicação.** Importe `APEX/f109.sql` pelo App Builder (Import) ou pelo SQLcl conectado como dono do schema.
 
-* **Oracle APEX (Application Express):** Framework low-code para criação da interface web moderna.
-* **PL/SQL:** Linguagem principal para regras de negócio, triggers e processamento de dados no backend.
-* **Banco de Dados Oracle:** Armazenamento estruturado e performático.
+## Alterando o sistema
 
----
+1. Extraia do banco o fonte atual da package e grave uma cópia em `PACKAGES/BACKUP/`.
+2. Altere o arquivo em `PACKAGES/<pasta>/`, compile e confira se o objeto ficou `VALID`.
+3. Se alterou alguma página, exporte a aplicação de novo para `APEX/f109.sql`:
+   ```
+   apex export -applicationid 109 -dir APEX
+   ```
+4. Faça o commit. Depois do envio, os backups em `PACKAGES/BACKUP/` podem ser apagados.
 
-## ⚙️ Funcionalidades Principais
+## Convenções
 
-* **Registro de Fretes:** Cadastro detalhado de viagens, motoristas e destinos.
-* **Módulo Contábil:** Automatização dos cálculos de custos, lucros e pagamentos.
-* **Dashboard de Indicadores:** Visualização rápida do desempenho logístico da empresa.
-* **Histórico Digital:** Acesso instantâneo a registros antigos sem a necessidade de busca em arquivos físicos.
+- **Codificação:** os fontes PL/SQL são **Windows-1252**. Compile com `set encoding windows-1252` no SQLcl; ler como UTF-8 grava caracteres trocados no banco.
+- **Nomes:** packages `pk_<assunto>`, procedures `pkb_<ação>`, functions `fkg_<retorno>`; parâmetros `en_`/`ev_`/`ed_` (entrada) e `sn_`/`sv_` (saída); variáveis `vn_`/`vv_`/`vd_`.
+- **Erros:** procedures de negócio devolvem `sv_sistema`, `sv_processo`, `sv_msg_erro` e `sn_cd_erro` em vez de levantar exceção para a tela.
+- **Situações:** a coluna `sit` é numérica e a descrição fica na tabela `DOMINIO` (chave `TABELA.COLUNA`).
 
----
+| Domínio | Valores |
+|---|---|
+| Título a receber / a pagar | 0 pendente · 1 pago parcial · 2 pago · 3 em atraso · 4 cancelado |
+| Frete | 0 em andamento · 1 concluído · 2 cancelado |
+| Venda | 0 em andamento · 1 concluída · 2 encerrada · 3 cancelada |
+| Pedido de compra | 0 em andamento · 1 concluído · 2 cancelado |
 
-## 👥 Contribuição e Autoria
-
-* **Empresa Beneficiária:** CARLOS ALBERTO FERREIRA E OUTRA.
-* **Desenvolvedor:** [ Leandro José de Carvalho Coelho ]
-* **Status do Projeto:** Em Produção 🚀
+O padrão completo está em [.claude/skills/padrao-plsql/SKILL.md](.claude/skills/padrao-plsql/SKILL.md).
