@@ -1,0 +1,117 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="48EFCB19-424D-4CA8-AE3A-C04D58549524" name="usuario">
+<createdBy>Leandro Coelho</createdBy>
+<createdTime>2026-12-24 11:58:17 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<ordsAlias>table_35</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="usuario_id" id="756FA559-48C9-41F8-8653-29B8D530C7D0">
+<createdBy>Leandro Coelho</createdBy>
+<createdTime>2026-12-24 11:58:17 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<identityColumn>true</identityColumn>
+<identityGeneration>BY DEFAULT</identityGeneration>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="cd_usu_bd" id="172EB603-8807-45C1-AF9B-247AF1950400">
+<createdBy>Leandro Coelho</createdBy>
+<createdTime>2026-12-24 11:58:17 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100</dataTypeSize>
+<ownDataTypeParameters>100,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nome" id="E38C3129-2439-4C2E-AC16-342FA33A6397">
+<createdBy>Leandro Coelho</createdBy>
+<createdTime>2026-12-24 11:58:17 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>200</dataTypeSize>
+<ownDataTypeParameters>200,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="senha_hash" id="D5BCD796-CC83-4E30-BF67-1C49D930F109">
+<createdBy>Leandro Coelho</createdBy>
+<createdTime>2026-12-24 11:58:17 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>128</dataTypeSize>
+<ownDataTypeParameters>128,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="salt" id="0793FE0D-3AA8-4933-A575-5E573B250763">
+<createdBy>Leandro Coelho</createdBy>
+<createdTime>2026-12-24 11:58:17 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>32</dataTypeSize>
+<ownDataTypeParameters>32,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="sit" id="70B67655-D918-498B-912B-7B6D8E5CD9A3">
+<createdBy>Leandro Coelho</createdBy>
+<createdTime>2026-12-24 11:58:17 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>1</dataTypePrecision>
+<ownDataTypeParameters>,1,</ownDataTypeParameters>
+<defaultValue><![CDATA['1']]></defaultValue>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="dt_incl" id="6AB9FDED-AE8B-44F5-84DE-2EB9BEF083A0">
+<createdBy>Leandro Coelho</createdBy>
+<createdTime>2026-12-24 11:58:17 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<defaultValue><![CDATA[SYSDATE]]></defaultValue>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="A6AED044-9A39-4255-A69B-041F2B45778D" name="usuario_pk">
+<createdBy>Leandro Coelho</createdBy>
+<createdTime>2026-12-24 11:58:17 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="756FA559-48C9-41F8-8653-29B8D530C7D0"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="503867B1-306E-4ACB-8DED-9FD151461C20" name="usuario_login_uk">
+<createdBy>Leandro Coelho</createdBy>
+<createdTime>2026-12-24 11:58:17 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="172EB603-8807-45C1-AF9B-247AF1950400"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

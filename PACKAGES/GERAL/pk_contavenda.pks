@@ -1,16 +1,12 @@
-create or replace package pk_printvenda is
+CREATE OR REPLACE package          pk_contavenda is
 
-
-  function fkg_nrovenda (en_venda_id  venda.venda_id%type) return number;
-
-  procedure pkb_html_pedvenda( en_venda_id  venda.venda_id%type
+procedure pkb_html_analvendas( en_dt_inic   in         date
+                             , en_dt_fim    in         date
+                             , en_clie_id   in         clie.clie_id%type
                              , sv_sistema   out nocopy varchar2
                              , sv_processo  out nocopy varchar2
                              , sv_msg_erro  out nocopy varchar2
                              , sn_cd_erro   out nocopy number
                              );
-
-
-
-end pk_printvenda;
+end pk_contavenda;
 /

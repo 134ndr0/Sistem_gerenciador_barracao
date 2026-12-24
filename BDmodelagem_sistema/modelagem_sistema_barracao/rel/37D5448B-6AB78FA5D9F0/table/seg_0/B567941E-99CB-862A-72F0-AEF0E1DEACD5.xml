@@ -59,6 +59,18 @@
 <colAssociation fkAssociation="492D274C-3211-3673-4E25-C3877D91E39D" referredColumn="3BAE3A85-6AD4-AAAF-99CB-A528D4563F8F"/>
 </associations>
 </Column>
+<Column name="obs" id="D2BC448A-48D1-47BD-B54A-9C54A6BB2C74">
+<createdBy>Leandro Coelho</createdBy>
+<createdTime>2026-12-24 11:58:17 UTC</createdTime>
+<ownerDesignName>modelagem_sistema_barracao</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100</dataTypeSize>
+<ownDataTypeParameters>100,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
 </columns>
 <indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
 <ind_PK_UK id="5E37B7E8-4CAF-AC1D-F974-01A2ADD0B35D" name="visttitrec_pk">

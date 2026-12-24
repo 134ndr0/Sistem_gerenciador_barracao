@@ -154,6 +154,10 @@
 <hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
 <bounds x="3194" y="1731" width="165" height="105"/>
 </OView>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="48EFCB19-424D-4CA8-AE3A-C04D58549524" otype="Table" vid="84924DA2-2B1B-4257-A2B8-D86BE5DAD6DE">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="3479" y="60" width="210" height="175"/>
+</OView>
 </objectViews>
 <connectors>
 <Connector class="oracle.dbtools.crest.swingui.relational.TVFKRelation" oid="0069AD12-7F7F-1AA7-0E5C-D8A2B9180148" otype="FKIndexAssociation" vid_source="4E749166-9140-E947-3C14-DB5C3DC96331" vid_target="58155438-379E-CAA9-FF6D-A602C7BBDCF8">

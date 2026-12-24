@@ -1,19 +1,19 @@
 <?xml version = '1.0' encoding = 'UTF-8'?>
 <oracle.dbtools.crest.model.design.relational.RelationalDesign>
-   <object objectType="sub_view" objectID="1269F78E-0EEA-F9E5-8A90-1E1920DA5D6B" name="ITEM_FRT - Item_fretes" visible="false"/>
-   <object objectType="sub_view" objectID="1FCD91D2-ABB4-0677-6A10-131B842E43BF" name="TIT_PAG - Titulos a pagar" visible="false"/>
-   <object objectType="sub_view" objectID="439B8251-0040-2F92-8C96-134EC16B3ABE" name="VEIC - Veículos internos" visible="true"/>
-   <object objectType="sub_view" objectID="509004F3-6F90-DFB1-45CF-DD56A79A8490" name="EMB - Embalagem" visible="false"/>
-   <object objectType="main_view" objectID="5E728B1D-10AE-4401-D77F-3104F0F05FE8" name="ca-frutas" visible="false"/>
-   <object objectType="sub_view" objectID="70C3CC1C-59D3-DD28-7F54-7F69EE394158" name="CONF_EMPR - Configurações p/ empresa" visible="true"/>
-   <object objectType="sub_view" objectID="907FEF5F-D23A-109D-24DE-AC0B4C093569" name="PROD - Produtos" visible="false"/>
-   <object objectType="sub_view" objectID="91B018D0-7345-88C3-1556-6E8A1D24ACFB" name="FRT - Fretes" visible="false"/>
-   <object objectType="sub_view" objectID="93E1BF38-F66A-8FEB-FDC6-F7B9B6DE8EAB" name="EST - Estoque" visible="false"/>
-   <object objectType="sub_view" objectID="A912E137-9B4F-50BA-F8EF-73EAF296D331" name="PEDCOM -  Pedido de Compra" visible="false"/>
-   <object objectType="sub_view" objectID="AF7045AA-2816-D12E-59A4-4D9E639367CF" name="TIT_REC - Titulos a receber" visible="false"/>
-   <object objectType="sub_view" objectID="DC4EEECC-F526-7EAC-86A5-6851B33B1F9E" name="COR - Corporativo" visible="true"/>
-   <object objectType="sub_view" objectID="E14F2816-93B4-FC7B-3132-408B85096A61" name="EMPCL - Empresa Cliente" visible="true"/>
+   <object objectType="main_view" objectID="5E728B1D-10AE-4401-D77F-3104F0F05FE8" name="ca-frutas" visible="true"/>
    <object objectType="sub_view" objectID="E21D50E7-06C4-02E2-25BD-B63B18EED7D9" name="ABAST - Abastecimento Veiculos Internos" visible="true"/>
+   <object objectType="sub_view" objectID="70C3CC1C-59D3-DD28-7F54-7F69EE394158" name="CONF_EMPR - Configurações p/ empresa" visible="false"/>
    <object objectType="sub_view" objectID="E78829BE-9009-3117-2690-53262E1E54D1" name="CONF_USU - Configurações usuários" visible="false"/>
-   <object objectType="sub_view" objectID="E904F435-447B-FA97-4FC3-98A7E6FBD99A" name="VND - Vendas" visible="false"/>
+   <object objectType="sub_view" objectID="DC4EEECC-F526-7EAC-86A5-6851B33B1F9E" name="COR - Corporativo" visible="true"/>
+   <object objectType="sub_view" objectID="509004F3-6F90-DFB1-45CF-DD56A79A8490" name="EMB - Embalagem" visible="false"/>
+   <object objectType="sub_view" objectID="E14F2816-93B4-FC7B-3132-408B85096A61" name="EMPCL - Empresa Cliente" visible="false"/>
+   <object objectType="sub_view" objectID="93E1BF38-F66A-8FEB-FDC6-F7B9B6DE8EAB" name="EST - Estoque" visible="false"/>
+   <object objectType="sub_view" objectID="91B018D0-7345-88C3-1556-6E8A1D24ACFB" name="FRT - Fretes" visible="false"/>
+   <object objectType="sub_view" objectID="1269F78E-0EEA-F9E5-8A90-1E1920DA5D6B" name="ITEM_FRT - Item_fretes" visible="false"/>
+   <object objectType="sub_view" objectID="A912E137-9B4F-50BA-F8EF-73EAF296D331" name="PEDCOM -  Pedido de Compra" visible="true"/>
+   <object objectType="sub_view" objectID="907FEF5F-D23A-109D-24DE-AC0B4C093569" name="PROD - Produtos" visible="false"/>
+   <object objectType="sub_view" objectID="1FCD91D2-ABB4-0677-6A10-131B842E43BF" name="TIT_PAG - Titulos a pagar" visible="false"/>
+   <object objectType="sub_view" objectID="AF7045AA-2816-D12E-59A4-4D9E639367CF" name="TIT_REC - Titulos a receber" visible="false"/>
+   <object objectType="sub_view" objectID="439B8251-0040-2F92-8C96-134EC16B3ABE" name="VEIC - Veículos internos" visible="true"/>
+   <object objectType="sub_view" objectID="E904F435-447B-FA97-4FC3-98A7E6FBD99A" name="VND - Vendas" visible="true"/>
 </oracle.dbtools.crest.model.design.relational.RelationalDesign>
